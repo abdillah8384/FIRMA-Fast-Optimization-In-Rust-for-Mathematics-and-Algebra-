@@ -1,20 +1,18 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/firma-syntax",
-    "crates/firma-ir",
-    "crates/firma-fosi",
-    "crates/firma-uncertainty",
-    "crates/firma-data",
-    "crates/firma-engine",
+    "crates/firma-agents",
+    "crates/firma-bilevel",
     "crates/firma-cli",
+    "crates/firma-global-minlp",
+    "crates/vectra-cli",
 ]
 
 [workspace.package]
-version = "0.3.0"
+version = "0.4.1"
 edition = "2021"
 authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
-license = "MIT"
+license = "LicenseRef-VECTRA-Commercial"
 
 [workspace.dependencies]
 serde = { version = "1.0", features = ["derive"] }
@@ -29,16 +27,14 @@ libloading = "0.8"
 dirs = "5.0"
 clap = { version = "4.5", features = ["derive"] }
 
-# Clarabel's semidefinite cones call BLAS/LAPACK through the `blas` and `lapack` crates. These
-# local stand-ins load the routines at run time from the OpenBLAS library in solvers/bin.
 [patch.crates-io]
-blas = { path = "crates/blas-shim/blas" }
-lapack = { path = "crates/blas-shim/lapack" }
-blas-src = { path = "crates/blas-shim/blas-src" }
-lapack-src = { path = "crates/blas-shim/lapack-src" }
+blas = { path = "../crates/blas-shim/blas" }
+lapack = { path = "../crates/blas-shim/lapack" }
+blas-src = { path = "../crates/blas-shim/blas-src" }
+lapack-src = { path = "../crates/blas-shim/lapack-src" }
 
-# Whole-program optimization: cross-crate inlining of the compiler and derivative code.
 [profile.release]
 opt-level = 3
 lto = "fat"
 codegen-units = 1
+strip = true

@@ -1,20 +1,43 @@
-# Rust
-/target/
-**/target/
+# Build & dependency outputs
+target/
+dist/
+studio/dist/
+studio/node_modules/
+studio/src-tauri/target/
 
-# Python
-__pycache__/
-*.pyc
+# Secrets & credentials — never commit!
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.lic
+secrets/
+credentials*.json
 
-# Editors and OS
-.vscode/
-.idea/
+# OS / Editor noise
 .DS_Store
 Thumbs.db
-
-# Local output
-*.log
 *.tmp
+*.log
+*.bak
 
-# Prebuilt firmac from a release
-/bin/
+# LaTeX build artifacts & unpublished manuscripts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.lof
+*.lol
+*.lot
+*.out
+*.toc
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+docs/springer_book/
+docs/Springer_BookSubmarine_Submission/
+docs/agents/
+dist/staging/

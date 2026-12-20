@@ -1,0 +1,64 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FIRMA Studio",
+  "version": "0.4.1",
+  "identifier": "id.ac.universitaspertamina.firma",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "FIRMA Studio v0.4.1",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1080,
+        "minHeight": 700,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost https://ipc.localhost; object-src 'none'; frame-ancestors 'none'; base-uri 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../../../solvers/bin/*": "solvers/bin/",
+      "../../../solvers/LICENSES/*": "solvers/LICENSES/",
+      "../../../examples/*.frm": "examples/",
+      "../../../examples/tutorial/*.frm": "examples/tutorial/",
+      "../../../examples/tutorial/compare/*": "examples/tutorial/compare/",
+      "../../../docs/ebook/build/FIRMA_Tutorial.pdf": "docs/FIRMA_Tutorial.pdf",
+      "../../../docs/ebook/build/FIRMA_Tutorial.html": "docs/FIRMA_Tutorial.html",
+      "../../../docs/INDUSTRIAL_PLATFORM.md": "docs/INDUSTRIAL_PLATFORM.md",
+      "../../../examples/data/*": "examples/data/",
+      "../../../examples/matpower/*.frm": "examples/matpower/",
+      "../../../examples/matpower/INDEX.csv": "examples/matpower/INDEX.csv",
+      "../../../examples/matpower/data/*": "examples/matpower/data/",
+      "../../../examples/matpower_ac/*.frm": "examples/matpower_ac/",
+      "../../../examples/matpower_ac/INDEX.csv": "examples/matpower_ac/INDEX.csv",
+      "../../../examples/matpower_ac/data/*": "examples/matpower_ac/data/"
+    },
+    "publisher": "Muhammad Abdillah - Electrical Engineering Study Program - Universitas Pertamina",
+    "copyright": "Copyright (c) 2026 Muhammad Abdillah - Universitas Pertamina",
+    "shortDescription": "FIRMA Studio v0.4.1 — Algebraic Mathematical Optimization IDE",
+    "longDescription": "FIRMA Studio v0.4.1 is a native Rust algebraic modeling and mathematical optimization desktop environment with unified multi-solver routing, automatic differentiation, mathematical verification certificates, IIS diagnosis, and built-in integrity protection.",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

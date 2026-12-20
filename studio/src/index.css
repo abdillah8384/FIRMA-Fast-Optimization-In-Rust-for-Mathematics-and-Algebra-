@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FIRMA Studio base layer: warm tinted neutrals, one accent (#2b6c8a), no gradients. */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(105, 100, 91, 0.4) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: rgba(105, 100, 91, 0.35);
+    border-radius: 9999px;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(43, 108, 138, 0.55);
+  }
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* numbers line up in tables, results and code */
+  table, .font-mono, output {
+    font-variant-numeric: tabular-nums;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(43, 108, 138, 0.22);
+    border-color: #2b6c8a;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  [role="menuitem"]:focus-visible {
+    outline: 2px solid #2b6c8a;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Light theme layer (html without .dark): accents shared with the dark
+   theme get deeper shades so they keep their contrast on paper.
+   ------------------------------------------------------------------ */
+html:not(.dark) body {
+  background: #eceae4;
+  color: #2b2a27;
+}
+html:not(.dark) .text-brand-200,
+html:not(.dark) .text-brand-300,
+html:not(.dark) .text-brand-400,
+html:not(.dark) .text-brand-500 { color: #245a73; }
+html:not(.dark) .text-emerald-300,
+html:not(.dark) .text-emerald-400 { color: #047857; }
+html:not(.dark) .text-rose-300,
+html:not(.dark) .text-rose-400 { color: #be123c; }
+html:not(.dark) .text-amber-300,
+html:not(.dark) .text-amber-400 { color: #a16207; }
+html:not(.dark) .text-teal-300,
+html:not(.dark) .text-teal-400 { color: #0f766e; }
+html:not(.dark) .text-slate-400 { color: #69645b; }
+html:not(.dark) .text-slate-300 { color: #524e47; }
+html:not(.dark) .hover\:text-slate-200:hover { color: #2b2a27; }
+
+/* Status surfaces */
+html:not(.dark) .bg-emerald-500\/10 { background-color: #ecf7f1; }
+html:not(.dark) .border-emerald-500\/30 { border-color: #b7e2cb; }
+html:not(.dark) .bg-rose-500\/10 { background-color: #fdf0f1; }
+html:not(.dark) .border-rose-500\/30 { border-color: #f5c6cc; }
+html:not(.dark) .bg-amber-500\/15 { background-color: #fbf5e6; }
+html:not(.dark) .border-amber-500\/40 { border-color: #ecd28f; }
+
+/* KaTeX math display refinement */
+.katex-display {
+  margin: 0.5rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.firma-editor-textarea {
+  tab-size: 4;
+  caret-color: #005eb8;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+/* Smooth modern IDE surface polish */
+html:not(.dark) body {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+button {
+  white-space: nowrap;
+}

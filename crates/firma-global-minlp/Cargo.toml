@@ -1,0 +1,10 @@
+[package]
+name = "firma-global-minlp"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "FIRMA v0.5.0 — Pure-Rust Global Spatial Branch-and-Bound (McCormick/FBBT) and ESH/ECP MINLP Solvers for Quadratic & Weymouth Gas Networks"
+
+[dependencies]
+serde = { workspace = true }

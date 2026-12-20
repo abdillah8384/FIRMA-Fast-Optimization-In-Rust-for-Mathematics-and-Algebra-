@@ -1,0 +1,12 @@
+[package]
+name = "firma-agents"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "FIRMA v0.4.0 Embedded Multi-Agent Optimization Runtime, Meta-Solver Router, IIS Repair & License Guard"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"

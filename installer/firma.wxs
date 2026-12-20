@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FIRMA v0.5.0 — Windows x64 MSI Installer (WiX v4) -->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="FIRMA 0.5.0"
+           Manufacturer="Muhammad Abdillah - Universitas Pertamina"
+           Version="0.5.0.0"
+           UpgradeCode="7B9E2E64-5D41-4E2A-9B31-8F5A0400F1A2"
+           Scope="perMachine">
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of FIRMA is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="FIRMA">
+        <Directory Id="BINFOLDER" Name="bin" />
+        <Directory Id="DOCSFOLDER" Name="docs" />
+        <Directory Id="EXAMPLESFOLDER" Name="examples" />
+      </Directory>
+    </StandardDirectory>
+
+    <Feature Id="ProductFeature" Title="FIRMA v0.5.0" Level="1">
+      <ComponentGroupRef Id="BinComponents" />
+      <ComponentGroupRef Id="RootDocsComponents" />
+      <ComponentRef Id="PathEnvComponent" />
+    </Feature>
+
+    <ComponentGroup Id="BinComponents" Directory="BINFOLDER">
+      <Component Id="FirmaCliExe" Guid="91A42C10-1F82-4A9E-8C22-040000000001">
+        <File Id="firmac_exe" Source="dist\staging\bin\firmac.exe" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <ComponentGroup Id="RootDocsComponents" Directory="INSTALLFOLDER">
+      <Component Id="ReadmeMd" Guid="91A42C10-1F82-4A9E-8C22-040000000002">
+        <File Id="readme_md" Source="dist\staging\README.md" KeyPath="yes" />
+      </Component>
+      <Component Id="AgentsMd" Guid="91A42C10-1F82-4A9E-8C22-040000000003">
+        <File Id="agents_md" Source="dist\staging\AGENTS.md" KeyPath="yes" />
+      </Component>
+      <Component Id="LicenseCommercialMd" Guid="91A42C10-1F82-4A9E-8C22-040000000004">
+        <File Id="license_commercial_md" Source="dist\staging\LICENSE-COMMERCIAL.md" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <Component Id="PathEnvComponent" Directory="INSTALLFOLDER" Guid="91A42C10-1F82-4A9E-8C22-040000000005">
+      <Environment Id="PATH"
+                   Name="PATH"
+                   Value="[BINFOLDER]"
+                   Permanent="no"
+                   Part="last"
+                   Action="set"
+                   System="yes" />
+      <CreateFolder />
+    </Component>
+  </Package>
+</Wix>

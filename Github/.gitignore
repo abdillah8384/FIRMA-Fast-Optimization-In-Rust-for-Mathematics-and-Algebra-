@@ -1,0 +1,43 @@
+# Build & dependency outputs
+target/
+dist/
+studio/dist/
+studio/node_modules/
+studio/src-tauri/target/
+
+# Secrets & credentials — never commit!
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.lic
+secrets/
+credentials*.json
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.bak
+
+# LaTeX build artifacts & unpublished manuscripts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.lof
+*.lol
+*.lot
+*.out
+*.toc
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+docs/springer_book/
+docs/Springer_BookSubmarine_Submission/
+docs/agents/
+dist/staging/

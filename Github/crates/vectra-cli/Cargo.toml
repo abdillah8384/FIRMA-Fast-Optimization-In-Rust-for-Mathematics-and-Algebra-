@@ -1,0 +1,19 @@
+[package]
+name = "vectra-cli"
+version = "0.4.1"
+edition = "2021"
+authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
+license = "LicenseRef-VECTRA-Commercial"
+description = "VECTRA™ v0.4.1 (Developed by FIRMA®) — Commercial Mathematical Optimization Compiler & CLI"
+
+[[bin]]
+name = "vectrac"
+path = "src/main.rs"
+
+[dependencies]
+clap = { workspace = true }
+firma-agents = { path = "../firma-agents" }
+firma-syntax = { path = "../../../crates/firma-syntax" }
+firma-ir = { path = "../../../crates/firma-ir" }
+firma-fosi = { path = "../../../crates/firma-fosi" }
+serde_json = { workspace = true }

@@ -1,220 +1,72 @@
-<div align="center">
+# FIRMA v0.4.1
+### **F**ast **O**ptimization **i**n **R**ust for **M**athematics and **A**lgebra
 
-# FIRMA
-
-### Fast Optimization in Rust for Mathematics and Algebra
-
-**Write textbook-style optimization models. Compile straight to native solver C-APIs with automatic differentiation, auto-classification, and industrial Digital Twin & HPC execution.**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-0.3.0-emerald.svg)](CHANGELOG.md)
-[![Rust](https://img.shields.io/badge/Rust-2021%20edition-orange.svg)](https://www.rust-lang.org/)
-[![Solvers](https://img.shields.io/badge/solvers-HiGHS%20%7C%20Ipopt%20%7C%20Clarabel%20%7C%2015%2B-purple.svg)](docs/solvers.md)
-
-[Get Started](docs/installation.md) · [Quickstart](docs/quickstart.md) · [Modeling Guide](docs/modeling.md) · [Solvers](docs/solvers.md) · [Releases](../../releases) · [Paper Benchmarks](REPRODUCE.md)
-
-```bash
-firmac run examples/01_unit_commitment_milp.frm
-```
-
-</div>
+> **Public GitHub Release — Built on FIRMA Core**  
+> **Founder & Principal Architect:** Muhammad Abdillah — Electrical Engineering Study Program, Universitas Pertamina  
+> **License:** See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)  
+> **Version:** `0.4.1` | **Windows Product & Installer:** `FIRMA` / `FIRMA Studio` (`id.ac.universitaspertamina.firma`)
 
 ---
 
-FIRMA is an open-source algebraic modeling language (`.frm`), Rust compiler (`firmac`), industrial online optimization engine, and desktop IDE (FIRMA Studio) for mathematical optimization. Models are written the way they appear in an operations-research textbook and compiled directly into solver data structures—no heavy runtime interpreter.
+## 1. Unified Identity in v0.4.0
 
-This repository contains the compiler workspace, the `firmac` CLI, example models across problem classes, and the computational study for the accompanying FIRMA paper submitted for publication.
+Starting with **v0.4.0**, the software uses a single, clean identity everywhere on Windows (identifiers, installer, Start Menu, CLI binary, and Studio desktop app):
 
-**Developer:** Muhammad Abdillah — Electrical Engineering Study Program, Universitas Pertamina, Jakarta, Indonesia
+- **Product Name:** **FIRMA** / **FIRMA Studio v0.4.1**
+- **CLI Binary:** `firmac.exe`
+- **Desktop GUI Binary:** `firma-studio.exe`
+- **Windows App Identifier:** `id.ac.universitaspertamina.firma`
+- **Installer & Portable Archives:** `FIRMA-Studio-0.4.1-windows-x64.msi`, `FIRMA-Studio-0.4.1-windows-x64-setup.exe`, `FIRMA-0.4.1-windows-x64.zip`
+- **Model File Format:** `.frm` (backward-compatible across all FIRMA versions)
+- **Security & Integrity:** Strict Tauri CSP, pure-Rust FIPS 180-4 SHA-256 verification, path/size input guards, and OS-native secret protection (Windows DPAPI). See [SECURITY.md](SECURITY.md).
 
 ---
 
-## Math to Code
+## 2. What Makes FIRMA v0.4.1 Different
 
-Write mathematical notation once; FIRMA detects the problem class, computes exact first and second derivatives where needed, and dispatches directly to the right solver.
+Compared to **Pyomo** (`pyomo.org`), **JuMP** (`jump.dev`), **AIMMS** (`aimms.com`), **AMPL** (`ampl.com`), **GAMS** (`gams.com`), and **PuLP** (`pypi.org/project/PuLP/`):
 
-<table>
-<tr>
-<th width="45%">Mathematical Model (Transportation LP)</th>
-<th width="55%">FIRMA Code (<code>transport.frm</code>)</th>
-</tr>
-<tr>
-<td valign="top">
+| Platform | Primary Differentiator vs FIRMA v0.4.1 |
+|---|---|
+| **Pyomo** (`pyomo.org`) | Pure-Python OOP modeling (`ConcreteModel`, `rule=` callbacks) with high memory/build overhead and external `.nl`/`.lp` serialization; FIRMA compiles AOT in Rust (`<5 ms` startup) with in-process C-API & native Rust solvers. |
+| **JuMP** (`jump.dev`) | Julia macro DSL (`@variable`, `@constraint`) with 5–20 s LLVM JIT latency and fragmented packages for stochastic/bilevel/robust; FIRMA provides native single-pass syntax for LP, MILP, QP, SOCP, SDP, NLP, MINLP, Stochastic (`CVaR`), Bilevel (`follower`), and Robust/DRO out of the box. |
+| **AIMMS** (`aimms.com`) | Proprietary attribute-tree GUI modeling (~3× more verbose) tied to heavy Windows/WebUI tooling; FIRMA offers clean textbook `.frm` syntax, native LaTeX/Unicode math, and lightweight ~10 MB deployment. |
+| **AMPL** (`ampl.com`) | Model files (`.mod`/`.dat`) are written and checked outside the solver engine through external tooling and `amplpy`; FIRMA runs **compiler-in-the-loop** verification directly inside the Rust core (`firma-syntax → firma-ir → firma-fosi`) with deterministic `@hard`/`@soft` IIS repair guardrails. |
+| **GAMS** (`gams.com`) | Requires two-pass `Equations` declarations, `=e=`/`=l=`/`=g=` operators, trailing `;`, and dollar conditionals `$(ord(t)>1)`; FIRMA uses single-pass declarations, chained bounds (`a <= x <= b`), unified `[i in I \| cond]` filters, and native Unicode (`Σ, ∈, ≤, ⪰`). |
+| **PuLP** (`pypi.org/project/PuLP/`) | Lightweight Python LP/MILP-only library (no native NLP, MINLP, SOCP, SDP, stochastic, bilevel, or robust support); FIRMA spans all major optimization classes in a single compiled engine with exact batched automatic differentiation. |
 
-$$\begin{aligned}
-\min_{x} \quad & \sum_{i \in I}\sum_{j \in J} c_{i,j} x_{i,j} \\
-\text{s.t.} \quad & \sum_{j \in J} x_{i,j} \le a_i && \forall i \in I \\
-& \sum_{i \in I} x_{i,j} \ge b_j && \forall j \in J \\
-& x_{i,j} \ge 0 && \forall i \in I, j \in J
-\end{aligned}$$
+See the full side-by-side comparison and code examples in [docs/02-syntax-comparison.md](docs/02-syntax-comparison.md).
 
-**Sets:**
-- $I = \{\text{Seattle}, \text{SanDiego}\}$
-- $J = \{\text{NewYork}, \text{Chicago}, \text{Topeka}\}$
+---
 
-**Auto-detected class:** `LP`  
-**Default solver:** `HiGHS 1.13`
+## 3. Unified 27-Solver FOSI Ecosystem (Free, Open-Source, GPU & Commercial)
 
-</td>
-<td valign="top">
+FIRMA v0.4.1 routes models automatically across **27 integrated FOSI backends**:
 
-```text
-model Transport
+- **Native Rust (Compiled-In, Zero External DLLs):** `RAHPR_LP`, `RAHPR_MILP`, `Clarabel`, `FIRMA_Native`
+- **In-Process Open-Source C-API (`solvers/bin`):** `HiGHS 1.13.1`, `Ipopt 3.14.19` (MUMPS + OpenBLAS)
+- **World-Leading Free / Open-Source MP Drivers:**
+  - **MILP / LP:** `SCIP`, `CBC`, `Clp`, `SYMPHONY`, `GLPK`
+  - **MINLP (Convex & Global Nonconvex):** `Bonmin` (convex MINLP, EPL-2.0), `Couenne` (global nonconvex MINLP spatial B&B, EPL-2.0), `SHOT` (supporting hyperplane MINLP, EPL-2.0)
+  - **Conic & QP First-Order:** `SCS` (LP/QP/SOCP/SDP, MIT), `OSQP` (ADMM QP, Apache-2.0)
+- **GPU-Accelerated Open-Source Solvers:**
+  - **`NVIDIA cuOpt`** (Open-Source **Apache-2.0** GPU LP/MILP/QP/SOCP/VRP via `FIRMA_CUOPT_URL`)
+  - **`cuPDLP` / `cuPDLPx`** (Open-Source **MIT** CUDA GPU-accelerated PDHG for massive sparse LPs)
+  - **`MadNLP`** (Open-Source **MIT** GPU/HPC interior-point NLP via NVIDIA `cuDSS`)
+- **Commercial C-API / MP Plugins (Customer License):** `Gurobi`, `CPLEX`, `Xpress`, `COPT`, `MOSEK`, `KNITRO`, `CONOPT`, `BARON`
 
-sets
-  I = {Seattle, SanDiego}
-  J = {NewYork, Chicago, Topeka}
+See [docs/04-solver-ecosystem.md](docs/04-solver-ecosystem.md) for the complete license, algorithm, and routing matrix.
 
-params
-  a[I] = {Seattle: 350, SanDiego: 600}            // supply
-  b[J] = {NewYork: 325, Chicago: 300, Topeka: 275} // demand
-  c[I, J] = 0.09                                   // cost per case
+---
 
-vars
-  x[I, J] >= 0
-
-minimize Cost: sum[i in I, j in J] c[i, j] * x[i, j]
-
-subject to
-  Supply[i in I]: sum[j in J] x[i, j] <= a[i]
-  Demand[j in J]: sum[i in I] x[i, j] >= b[j]
-
-end
-
-solve Transport
-```
-
-</td>
-</tr>
-</table>
-
-Run it from the terminal:
+## 4. Building Windows Release Artifacts (`.exe`, `.msi`, `.zip`)
 
 ```powershell
-firmac run transport.frm
+.\build_release.ps1
 ```
-
-> **Tip:** FIRMA also accepts Unicode math notation directly in `.frm` files (`Σ`, `∈`, `≤`, `≥`, `⪰`), and can render any model back to publication-ready LaTeX with `firmac latex transport.frm`.
-
----
-
-## Guides
-
-Follow the documentation step by step—from installation to production Digital Twin deployment.
-
-| Guide | What you'll learn |
-|---|---|
-| **[Installation](docs/installation.md)** | Download prebuilt `firmac` & FIRMA Studio (Windows x64) or build from source with Cargo. |
-| **[Quickstart](docs/quickstart.md)** | Build, check, solve, and visualize your first optimization model in under 2 minutes. |
-| **[Modeling Guide](docs/modeling.md)** | Sets, parameters, data formulas, CSV/XLSX loading, variables, indexed constraints with filters, ASCII/Unicode syntax, and nonlinear expressions. |
-| **[Solvers](docs/solvers.md)** | Problem-class auto-detection, bundled solvers (`HiGHS`, `Ipopt`, `Clarabel`, `FIRMA_Native`), commercial plugins, external MP drivers, and `NVIDIA cuOpt`. |
-| **[Results & Visualization](docs/results-and-plotting.md)** | Inspect solver output, generate interactive HTML charts (`plot bar`, `line`, `stacked`, `pie`, `heatmap`), and export plot/benchmark CSVs. |
-| **[CLI, Formatting & Debugging](docs/debugging-and-cli.md)** | Measure parse/compile/solve timings (`check`), format code (`fmt`), render LaTeX (`latex`), and migrate FIRMA 1/2 models (`migrate`). |
-| **[I/O & Data Streaming](docs/io-and-data.md)** | Import `csv()` / `xlsx()`, export CPLEX `.lp` / `.mps`, and aggregate huge CSV/TSV/NDJSON datasets with $O(1)$ memory (`bigdata`). |
-| **[Advanced: Stochastic, Bilevel, Robust & Digital Twins](docs/advanced-optimization.md)** | Two-stage stochastic programming (`E[]`, `CVaR`), bilevel KKT reformulation (`follower`), Robust/DRO, closed-loop Digital Twins, HPC sweeps, and REST/MCP server. |
-| **[Industrial Platform Reference](docs/INDUSTRIAL_PLATFORM.md)** | Full API endpoints and architecture for FIRMA Engine v0.3.0 (`firmac serve`, `/api/v1/*`, MCP JSON-RPC 2.0). |
-| **[Contributing](CONTRIBUTING.md)** | Report bugs, improve documentation, submit PRs, and run the test suite. |
-
----
-
-## Why FIRMA?
-
-- **Textbook-style `.frm` language:** `model … end` blocks with `sets`, `params`, `vars`, `minimize`/`maximize`, and `subject to`, plus indexed constraint families (`Supply[i in I | cond]`).
-- **Auto-classification across 10 problem classes:** `LP`, `MILP`, `QP`, `MIQP`, `SOCP`, `SDP`, `NLP`, `MINLP`, two-stage stochastic (`E[]`, `CVaR`), and bilevel (`follower` → KKT/Big-M MPEC).
-- **Exact automatic differentiation:** Template-based first and second derivatives generated for `Ipopt` without external AD overhead.
-- **Presolve & block decomposition (0.2.1+):** Positional evaluation of data formulas and linear sums, plus automatic block-by-block solving for separable models.
-- **15+ solver backends:** Native Rust (`Clarabel`, `FIRMA_Native`), C-API bundled (`HiGHS 1.13`, `Ipopt 3.14` + MUMPS), dynamic commercial plugins (`Gurobi`, `CPLEX`, `Xpress`, `COPT`, `MOSEK`, `KNITRO`, `CONOPT`), AMPL-MP-style external drivers (`SCIP`, `CBC`, `GLPK`, `BARON`, `SHOT`, `Bonmin`), and GPU microservice (`NVIDIA cuOpt`).
-- **Built-in Industrial Platform (0.3.0):** REST/Web/MCP server (`firmac serve`), closed-loop Digital Twin hub with Hampel+Kalman denoising (`firmac twin-sim`), exact Robust/DRO reformulations (`firmac robust`), parallel HPC Hypercube sweeps (`firmac sweep`), Slurm/PBS/Kubernetes manifest generator (`firmac hpc-manifest`), and out-of-core streaming aggregation (`firmac bigdata`).
-
----
-
-## Example Gallery
-
-All examples live in [`examples/`](examples) and are verified by the test suite.
-
-| File | Class | Solver | Highlights |
-|---|---|---|---|
-| [`01_unit_commitment_milp.frm`](examples/01_unit_commitment_milp.frm) | MILP | `HiGHS` | Multi-period power dispatch, ramping filters (`t > 1`), stacked/line/heatmap plots |
-| [`02_economic_dispatch_qp.frm`](examples/02_economic_dispatch_qp.frm) | QP | `Clarabel` | Quadratic fuel cost, marginal cost bar chart |
-| [`03_socp_robust_portfolio.frm`](examples/03_socp_robust_portfolio.frm) | SOCP | `Clarabel` | Second-order cone `norm2(...) <= risk_cap` (try `HiGHS` for OA bridging) |
-| [`04_sdp_maxcut_psd.frm`](examples/04_sdp_maxcut_psd.frm) | SDP | `Clarabel` | Symmetric PSD cone `X >=_psd 0`, `trace(C * X)` |
-| [`05_stochastic_cvar_dispatch.frm`](examples/05_stochastic_cvar_dispatch.frm) | Stochastic LP | `HiGHS` | Two-stage `stage 1` / `stage 2`, `E[]` and `CVaR(0.9)` linearization |
-| [`06_bilevel_strategic_bidding.frm`](examples/06_bilevel_strategic_bidding.frm) | Bilevel → MILP | `HiGHS` | Leader–follower market bidding with automatic KKT + Big-M MPEC |
-| [`07_csv_excel_power_dispatch.frm`](examples/07_csv_excel_power_dispatch.frm) | MILP + I/O | `HiGHS` | Data loaded directly via `csv(...)` / `xlsx(...)` |
-| [`08_robust_capacity_expansion_milp.frm`](examples/08_robust_capacity_expansion_milp.frm) | Robust MILP | `HiGHS` | Capacity expansion under uncertainty |
-| [`industrial_digital_twin_microgrid.frm`](examples/industrial_digital_twin_microgrid.frm) | Digital Twin | `auto` | Ready for `twin-sim`, `robust`, `sweep`, and `hpc-manifest` |
-
----
-
-## Quick Install & Build
-
-### Option A — Prebuilt binaries (Windows x64)
-Download `firmac-<version>-windows-x64.zip`, the **FIRMA Studio** desktop installer, and the tutorial book from [Releases](../../releases).
-
-### Option B — Build from source
-Requirements: Rust toolchain (tested with Rust 1.100). Windows x64 solver libraries are included in `solvers/bin`.
-
-```powershell
-# Build the CLI compiler
-cargo build --release -p firma-cli
-
-# Run an example
-target\release\firmac.exe run examples\01_unit_commitment_milp.frm
-
-# Verify all workspace tests
-cargo test --workspace
-```
-
-See the full [Installation Guide](docs/installation.md) for solver discovery and optional commercial plugins.
-
----
-
-## Repository Layout
-
-| Path | Contents |
-|---|---|
-| `crates/firma-syntax` | Lexer, parser, AST, formatter, LaTeX renderer, and FIRMA 1/2 migrator |
-| `crates/firma-ir` | Compiler to internal IR, automatic differentiation, presolve, plot engine, LP/MPS export |
-| `crates/firma-fosi` | Unified solver interface (`HiGHS`, `Ipopt`, `Clarabel`, `FIRMA_Native`, plugins, MP drivers, `cuOpt`) |
-| `crates/firma-uncertainty` | Signal denoising (Hampel, Kalman, EWMA, Savitzky-Golay), scenarios, VaR/CVaR, Robust/DRO |
-| `crates/firma-data` | Out-of-core $O(1)$-memory streaming CSV/TSV/NDJSON aggregation |
-| `crates/firma-engine` | REST/Web/MCP server, Digital Twin hub, HPC sweeps & cluster manifests |
-| `crates/firma-cli` | The `firmac` command-line tool |
-| `examples/` | Verified example models covering every supported problem class |
-| `solvers/` | Bundled HiGHS, Ipopt, and dependencies (Windows x64) with [`LICENSES`](solvers/LICENSES) |
-| `tools/` | MATPOWER-to-FIRMA converters for AC-OPF instance generation |
-| `benchmarks/` | Models, instances, scripts, and raw results (see [REPRODUCE.md](REPRODUCE.md)) |
-
----
-
-## Computational Study & Citation
-
-The [`benchmarks/`](benchmarks) folder holds the FIRMA, GAMS, and JuMP models, instance generators, benchmark scripts, and raw per-run results behind the paper. See [REPRODUCE.md](REPRODUCE.md) for software versions and exact reproduction commands.
-
-If you use FIRMA in your research or engineering workflows, please cite it using [`CITATION.cff`](CITATION.cff):
-
-```bibtex
-@software{abdillah2026firma,
-  author       = {Abdillah, Muhammad},
-  title        = {{FIRMA: Fast Optimization in Rust for Mathematics and Algebra}},
-  year         = {2026},
-  version      = {0.3.0},
-  url          = {https://github.com/abdillah8384/FIRMA-Fast-Optimization-In-Rust-for-Mathematics-and-Algebra-},
-  license      = {MIT}
-}
-```
-
----
-
-## Resources
-
-- **Source & Issue Tracker:** [GitHub Repository](../../issues)
-- **Releases & FIRMA Studio:** [GitHub Releases](../../releases)
-- **Paper Reproduction:** [REPRODUCE.md](REPRODUCE.md)
-- **Changelog:** [CHANGELOG.md](CHANGELOG.md)
-- **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md)
-
-## License
-
-FIRMA is released under the [MIT License](LICENSE), © 2026 Muhammad Abdillah.  
-Bundled solver libraries in `solvers/bin` retain their respective licenses (HiGHS: MIT; Ipopt: EPL-2.0; MUMPS: CeCILL-C; OpenBLAS: BSD-3-Clause; others), listed in [`solvers/LICENSES`](solvers/LICENSES).
+Produces:
+- `dist\firmac.exe` (CLI)
+- `dist\FIRMA-Studio-0.4.1-windows-x64.exe` (Desktop IDE)
+- `dist\FIRMA-Studio-0.4.1-windows-x64.msi` (Windows Installer)
+- `dist\FIRMA-Studio-0.4.1-windows-x64-setup.exe` (NSIS Installer)
+- `dist\FIRMA-0.4.1-windows-x64.zip` (Portable bundle with SHA-256 checksums)

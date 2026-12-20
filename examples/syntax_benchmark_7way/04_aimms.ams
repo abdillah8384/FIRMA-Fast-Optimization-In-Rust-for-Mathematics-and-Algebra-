@@ -1,0 +1,33 @@
+! 4/7: AIMMS (.ams)
+! Verbose attribute-tree object declarations (IndexDomain, Range, Definition, MathematicalProgram).
+
+Set Generators { Index: g; Definition: data { Coal, Gas, Peaker }; }
+Set Periods    { Index: t; Definition: ElementRange(1, 6); }
+
+Parameter c_var  { IndexDomain: g; Definition: data { Coal: 22, Gas: 38, Peaker: 65 }; }
+Parameter c_fix  { IndexDomain: g; Definition: data { Coal: 500, Gas: 200, Peaker: 50 }; }
+Parameter p_min  { IndexDomain: g; Definition: data { Coal: 80, Gas: 30, Peaker: 10 }; }
+Parameter p_max  { IndexDomain: g; Definition: data { Coal: 300, Gas: 180, Peaker: 100 }; }
+Parameter ramp   { IndexDomain: g; Definition: data { Coal: 70, Gas: 90, Peaker: 100 }; }
+Parameter demand { IndexDomain: t; Definition: data { 1: 210, 2: 260, 3: 340, 4: 410, 5: 380, 6: 290 }; }
+
+Variable p { IndexDomain: (g, t); Range: nonnegative; }
+Variable u { IndexDomain: (g, t); Range: binary; }
+Variable TotalCost {
+    Definition: sum[(g, t), c_var(g) * p(g, t) + c_fix(g) * u(g, t)];
+}
+
+Constraint Balance { IndexDomain: t;                 Definition: sum[g, p(g, t)] = demand(t); }
+Constraint GenMin  { IndexDomain: (g, t);            Definition: p(g, t) >= p_min(g) * u(g, t); }
+Constraint GenMax  { IndexDomain: (g, t);            Definition: p(g, t) <= p_max(g) * u(g, t); }
+Constraint RampUp  { IndexDomain: (g, t) | ord(t)>1; Definition: p(g, t) - p(g, t-1) <= ramp(g); }
+
+MathematicalProgram UnitCommitment {
+    Objective: TotalCost;
+    Direction: minimize;
+    Constraints: AllConstraints;
+    Variables: AllVariables;
+    Type: MIP;
+}
+
+Procedure MainExecution { Body: { solve UnitCommitment; } }

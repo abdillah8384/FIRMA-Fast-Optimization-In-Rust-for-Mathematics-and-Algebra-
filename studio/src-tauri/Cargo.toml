@@ -1,0 +1,35 @@
+[workspace]
+
+[package]
+name = "firma-studio"
+version = "0.4.1"
+edition = "2021"
+authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
+license = "LicenseRef-FIRMA-Commercial"
+description = "FIRMA Studio v0.4.1 — Algebraic Mathematical Optimization IDE"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+firma-syntax = { path = "../../../crates/firma-syntax" }
+firma-ir = { path = "../../../crates/firma-ir" }
+firma-fosi = { path = "../../../crates/firma-fosi" }
+firma-agents = { path = "../../crates/firma-agents" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dirs = "5.0"
+ureq = { version = "2.10", features = ["json"] }
+
+[patch.crates-io]
+blas = { path = "../../../crates/blas-shim/blas" }
+lapack = { path = "../../../crates/blas-shim/lapack" }
+blas-src = { path = "../../../crates/blas-shim/blas-src" }
+lapack-src = { path = "../../../crates/blas-shim/lapack-src" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

@@ -4,19 +4,14 @@ version.workspace = true
 edition.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "FIRMA Command-Line Compiler & Solver Runner (`firmac`)"
+description = "FIRMA v0.4.1 — Native Rust Algebraic Mathematical Optimization CLI"
 
 [[bin]]
 name = "firmac"
 path = "src/main.rs"
 
 [dependencies]
-rayon = { workspace = true }
-firma-syntax = { path = "../firma-syntax" }
-firma-ir = { path = "../firma-ir" }
-firma-fosi = { path = "../firma-fosi" }
-firma-uncertainty = { path = "../firma-uncertainty" }
-firma-data = { path = "../firma-data" }
-firma-engine = { path = "../firma-engine" }
-clap = { workspace = true }
-serde_json = { workspace = true }
+clap = { version = "4.5", features = ["derive"] }
+firma-agents = { path = "../firma-agents" }
+firma-bilevel = { path = "../firma-bilevel" }
+serde_json = "1.0"

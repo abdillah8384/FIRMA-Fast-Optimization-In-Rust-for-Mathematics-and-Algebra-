@@ -88,9 +88,9 @@ dependencies = [
 
 [[package]]
 name = "autocfg"
-version = "1.5.1"
+version = "1.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
+checksum = "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c"
 
 [[package]]
 name = "bitflags"
@@ -461,48 +461,35 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c6e8948ce679d00a02a94739ea185595dca7118ed04feb991127e443bd3d761f"
 
 [[package]]
+name = "firma-agents"
+version = "0.4.1"
+dependencies = [
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "firma-bilevel"
+version = "0.4.1"
+dependencies = [
+ "serde",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "firma-cli"
-version = "0.3.0"
+version = "0.4.1"
 dependencies = [
  "clap",
- "firma-data",
- "firma-engine",
- "firma-fosi",
- "firma-ir",
- "firma-syntax",
- "firma-uncertainty",
- "rayon",
- "serde_json",
-]
-
-[[package]]
-name = "firma-data"
-version = "0.3.0"
-dependencies = [
- "csv",
- "firma-uncertainty",
- "rayon",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "firma-engine"
-version = "0.3.0"
-dependencies = [
- "firma-data",
- "firma-fosi",
- "firma-ir",
- "firma-syntax",
- "firma-uncertainty",
- "rayon",
- "serde",
+ "firma-agents",
+ "firma-bilevel",
  "serde_json",
 ]
 
 [[package]]
 name = "firma-fosi"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "blas",
  "clarabel",
@@ -510,14 +497,23 @@ dependencies = [
  "firma-ir",
  "firma-syntax",
  "libloading",
+ "rahpr-lp",
+ "rahpr-milp",
  "serde",
  "serde_json",
  "thiserror 2.0.21",
 ]
 
 [[package]]
+name = "firma-global-minlp"
+version = "0.4.1"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "firma-ir"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "calamine",
  "csv",
@@ -531,21 +527,10 @@ dependencies = [
 
 [[package]]
 name = "firma-syntax"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
-]
-
-[[package]]
-name = "firma-uncertainty"
-version = "0.3.0"
-dependencies = [
- "firma-ir",
- "firma-syntax",
- "rayon",
- "serde",
- "serde_json",
 ]
 
 [[package]]
@@ -633,9 +618,9 @@ checksum = "b9e0384b61958566e926dc50660321d12159025e767c18e043daf26b70104c39"
 
 [[package]]
 name = "indexmap"
-version = "2.14.2"
+version = "2.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
+checksum = "79f7d9f3c5adb32b20c91a75e49ba642d67cf8a0c3df7432e685f2bfefa14b78"
 dependencies = [
  "equivalent",
  "hashbrown",
@@ -821,6 +806,21 @@ name = "r-efi"
 version = "7.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
+
+[[package]]
+name = "rahpr-lp"
+version = "0.3.0"
+dependencies = [
+ "rayon",
+]
+
+[[package]]
+name = "rahpr-milp"
+version = "0.3.0"
+dependencies = [
+ "rahpr-lp",
+ "rayon",
+]
 
 [[package]]
 name = "rayon"
@@ -1064,6 +1064,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "vectra-cli"
+version = "0.4.1"
+dependencies = [
+ "clap",
+ "firma-agents",
+ "firma-fosi",
+ "firma-ir",
+ "firma-syntax",
+ "serde_json",
+]
+
+[[package]]
 name = "wasi"
 version = "0.11.1+wasi-snapshot-preview1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1286,9 +1298,9 @@ dependencies = [
 
 [[package]]
 name = "zlib-rs"
-version = "0.6.9"
+version = "0.6.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac"
+checksum = "7e4ed0bf7436019eef56a2c8f4a7a7b420b63852ef94040b93a82877682feb14"
 
 [[package]]
 name = "zmij"
