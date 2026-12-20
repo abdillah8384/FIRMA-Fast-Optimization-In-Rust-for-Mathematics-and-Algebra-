@@ -1,15 +1,9 @@
-# 08 — Security, Commercial Licensing & IP Protection
+# 08 — Security & Licensing
 
-## 1. Cryptographic Commercial License Manager (`firma_agents::licensing`)
-To protect FIRMA v0.4.0 as closed-source commercial software, every binary embeds a zero-dependency **Ed25519 Offline License Verifier**:
-- **License File (`FIRMA.lic`):** JSON payload containing `license_id`, `customer`, `tier` (`Pro`, `Enterprise`, `HpcCluster`, `Oem`, `AcademicEval`), `max_seats`, `max_cores`, `allowed_features`, `machine_fingerprint` (optional for node-locked), `issued_at`, and `expires_at`, paired with an **Ed25519 digital signature** verified against the compiled-in vendor public key.
-- **Air-Gapped Friendly:** Industrial plants, defense contractors, and utilities can run FIRMA completely offline without phone-home telemetry.
-- **Feature Gating:**
-  - `core_aml` — Base compiler & native/open-source solvers
-  - `agent_runtime` — 11-agent orchestrator, IIS repair & executive reporter
-  - `commercial_fosi` — Dynamic C-API plugins (Gurobi, CPLEX, MOSEK, Xpress, COPT, KNITRO, CONOPT)
-  - `digital_twin_dro` — Closed-loop Digital Twin & Robust/DRO counterparts
-  - `hpc_cluster` — Slurm/PBS/K8s multi-node sweeps & NVIDIA cuOpt
+## 1. License
+FIRMA v0.4.x is free and open-source software released under the **MIT License** (see [`LICENSE`](../LICENSE)), like every earlier version. There are no license keys, paid tiers or feature gates: all features, including the commercial-solver plugins, Digital Twin, Robust/DRO and HPC tooling, are available to everyone. Commercial solvers such as Gurobi or CPLEX still need their own vendor licenses.
+
+For integrity of downloaded binaries, release-artifact verification (`SHA256SUMS.txt`) and the hardening measures in FIRMA Studio, see [`SECURITY.md`](../SECURITY.md).
 
 ## 2. AI & Model Security Controls
 - **Prompt-Injection Isolation:** External user text is strictly separated from `.frm` AST and compiler calls; no LLM output can execute shell commands or bypass `@hard` constraint locks.

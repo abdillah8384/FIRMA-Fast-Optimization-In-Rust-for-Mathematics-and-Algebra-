@@ -1,18 +1,17 @@
-# 12 — Commercial Packaging, Editions & Migration from FIRMA v0.3.1
+# 12 — Packaging & Migration from FIRMA v0.3.x
 
-## 1. Commercial Product Tiers
+## 1. Distribution
+FIRMA v0.4.x is distributed under the **MIT License** as one edition with every feature included:
 
-| Feature | **Academic Eval** *(Restricted)* | **FIRMA Pro** *(Workstation)* | **FIRMA Enterprise** *(Floating/Server)* | **FIRMA HPC / OEM** *(Cluster/Embedded)* |
-|---|---|---|---|---|
-| **Compiler & Native Solvers** (`HiGHS`, `Ipopt`, `Clarabel`, `RAHPR`) | Included | Included | Included | Included |
-| **FIRMA Studio Desktop IDE** | Included | Included | Included | Custom White-Label |
-| **11-Agent Verified Runtime & IIS Repair** | Limited | Local Copilot | Full Autonomous + MCP | Distributed Cluster |
-| **Commercial Solver Plugins** (`Gurobi`, `CPLEX`, `MOSEK`, etc.) | — | Add-on | Included | Included |
-| **Digital Twin Hub & Robust/DRO Engine** | — | Single Twin | Multi-Tenant Unlimited | High-Availability + GPU |
-| **Air-Gapped Offline License (`FIRMA.lic`)** | Time-limited | Node-locked | Floating Server | Site / OEM Royalty |
-| **SLA & Priority Engineering Support** | Community | Business Hours | 24×7 Enterprise SLA | Dedicated OR Architect |
+| Artifact | Contents |
+|---|---|
+| `FIRMA-Studio-0.4.1-windows-x64-setup.exe` / `.msi` | FIRMA Studio desktop IDE with the bundled open-source solvers |
+| `FIRMA-0.4.1-windows-x64.zip` | Portable `firmac.exe` CLI with `solvers/bin`, docs and examples |
+| `SHA256SUMS.txt` | SHA-256 checksums for verifying the downloads |
+| Source code | This repository; build with `cargo build --release` or `build_release.ps1` |
 
-## 2. Migration Path from Open-Access FIRMA v0.3.1
-1. Existing `.frm` models run **unchanged** under `FIRMAc run model.frm`.
-2. To adopt v0.4.0 agentic capabilities, rename to `.frm` (optional) and add `@hard`/`@soft` annotations plus an `agent { ... }` block.
-3. Replace MIT open-access binaries with signed commercial installers and install `FIRMA.lic` at `~/.FIRMA/FIRMA.lic` or via `FIRMA_LICENSE_PATH`.
+Commercial solvers (Gurobi, CPLEX, MOSEK, Xpress, COPT, KNITRO, CONOPT, BARON) are loaded as plugins when installed and need their own vendor licenses.
+
+## 2. Migration from FIRMA v0.3.x
+1. Existing `.frm` models run **unchanged** under `firmac run model.frm`.
+2. To use the v0.4 capabilities, add `@hard`/`@soft` annotations and an `agent { ... }` block where needed.

@@ -32,4 +32,4 @@ FIRMA v0.4.0 expands the MCP server (`protocolVersion: "2024-11-05"`) from 4 too
 8. `FIRMA_compare_syntax` — Translate or compare a model snippet between FIRMA and GAMS, AMPL, AIMMS, Julia/JuMP, Pyomo, or MATLAB.
 
 ### Authentication & RBAC Headers
-All enterprise endpoints require `Authorization: Bearer <API_KEY>` or `X-API-Key: <KEY>` and validate the active commercial license certificate before execution.
+When the server is exposed beyond `127.0.0.1`, endpoints require `Authorization: Bearer <API_KEY>` or `X-API-Key: <KEY>`, using a key you configure for your own deployment. No FIRMA license key is involved.

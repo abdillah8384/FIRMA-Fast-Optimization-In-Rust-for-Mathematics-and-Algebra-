@@ -9,7 +9,6 @@ Because FIRMA v0.4.0 records every model SHA-256 hash, parameter snapshot, solve
 1. **Stateless Compute Failover:** Active-passive or active-active Kubernetes/VM clusters can re-execute any in-flight optimization job deterministically from the persisted Blackboard snapshot.
 2. **Air-Gapped Cold Standby:** Maintain a verified offline bundle containing:
    - Signed `FIRMAc` & `FIRMA-studio` binaries + `solvers/bin` shared libraries
-   - Backup signed `FIRMA.lic` disaster-recovery floating key
    - Encrypted snapshots of `ProjectMemory` ledger and versioned `.frm` models
 3. **LLM Outage Graceful Degradation:** If an external LLM provider becomes unreachable, `firma-agents` automatically falls back to **Deterministic Offline Mode** (heuristic solver routing + exact Rust IIS relaxation + structured template executive reporting) so mission-critical plant optimization **never halts**.
 
