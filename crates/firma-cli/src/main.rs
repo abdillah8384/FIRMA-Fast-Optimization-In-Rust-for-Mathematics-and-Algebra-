@@ -1,6 +1,6 @@
 //! FIRMA v0.4.1 — Native Rust Algebraic Mathematical Optimization CLI (`firmac.exe`)
 //! Fast Optimization in Rust for Mathematics and Algebra
-//! Copyright © 2026 Muhammad Abdillah. All Rights Reserved.
+//! Copyright © 2026 Muhammad Abdillah. Licensed under the MIT License.
 
 use std::io::{self, BufRead, Read, Write};
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -160,7 +160,7 @@ fn dispatch(cmd: Commands) {
             println!("FIRMA v0.4.1");
             println!("Name    : Fast Optimization in Rust for Mathematics and Algebra");
             println!("Author  : Muhammad Abdillah — Electrical Engineering, Universitas Pertamina");
-            println!("License : Proprietary Commercial Software (v0.4.1)");
+            println!("License : MIT");
             println!("Native  : RAHPR_LP, RAHPR_MILP, FIRMA_MINLP, Clarabel, FIRMA_Native");
             println!("Free/OS : HiGHS, Ipopt, SCIP, CBC, Clp, SYMPHONY, GLPK, Bonmin, Couenne, SHOT, SCS, OSQP");
             println!("GPU     : NVIDIA cuOpt (Apache-2.0), cuPDLP / cuPDLPx (MIT), MadNLP (MIT)");

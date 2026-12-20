@@ -89,7 +89,7 @@ if (Test-Path $ParentSolvers) { Copy-Item -Recurse -Force $ParentSolvers (Join-P
 
 Copy-Item (Join-Path $Root "README.md")             $StageDir
 Copy-Item (Join-Path $Root "SECURITY.md")           $StageDir
-Copy-Item (Join-Path $Root "LICENSE-COMMERCIAL.md") $StageDir
+Copy-Item (Join-Path $Root "LICENSE")               $StageDir
 Copy-Item -Recurse -Force (Join-Path $Root "docs")     (Join-Path $StageDir "docs")
 New-Item -ItemType Directory -Force -Path (Join-Path $StageDir "examples") | Out-Null
 $ParentExamples = Join-Path $Parent "examples"

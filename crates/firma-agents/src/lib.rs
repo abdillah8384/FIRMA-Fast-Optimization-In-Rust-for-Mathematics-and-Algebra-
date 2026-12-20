@@ -1,7 +1,7 @@
 //! FIRMA v0.5.0 — Embedded Multi-Agent Optimization Runtime & Harness² Engine
 //!
 //! **FIRMA** (*Fast Optimization in Rust for Mathematics and Algebra*)
-//! Copyright © 2026 Muhammad Abdillah. Proprietary Commercial Software.
+//! Copyright © 2026 Muhammad Abdillah. Licensed under the MIT License.
 //!
 //! This crate embeds the zero-hallucination, compiler-in-the-loop multi-agent
 //! runtime directly inside the Rust optimization engine:

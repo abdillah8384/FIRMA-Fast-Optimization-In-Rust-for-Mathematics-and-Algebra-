@@ -12,7 +12,7 @@ members = [
 version = "0.4.1"
 edition = "2021"
 authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
-license = "LicenseRef-VECTRA-Commercial"
+license = "MIT"
 
 [workspace.dependencies]
 serde = { version = "1.0", features = ["derive"] }

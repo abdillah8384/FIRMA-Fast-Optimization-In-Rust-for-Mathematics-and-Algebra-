@@ -16,7 +16,7 @@ However, enterprise operations research teams face three bottlenecks that pure m
 ## 2. Commercial Identity
 
 - **Product Name:** **FIRMA** (*Verified Enterprise Computation, Telemetry & Reasoning Architecture — Developed by FIRMA®*)
-- **Heritage Line:** Powered by the **FIRMA® v0.4.0** Proprietary Rust Core
+- **Heritage Line:** Powered by the **FIRMA v0.4** open-source (MIT) Rust Core
 - **License Model:** Closed-Source Commercial License (Pro Workstation, Enterprise Floating, HPC/Cloud Cluster, OEM Embedded). Open-access distribution ended at FIRMA v0.3.1 (MIT).
 - **Primary File Extension:** `.frm` (FIRMA Model — full superset of `.frm` v0.3.1 syntax)
 - **Primary CLI:** `FIRMAc` (backward-compatible symlink/alias `firmac`)

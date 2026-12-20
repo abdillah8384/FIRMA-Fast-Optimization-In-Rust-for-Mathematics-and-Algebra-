@@ -3,7 +3,7 @@
 
 > **Public GitHub Release — Built on FIRMA Core**  
 > **Founder & Principal Architect:** Muhammad Abdillah — Electrical Engineering Study Program, Universitas Pertamina  
-> **License:** See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md)  
+> **License:** MIT — see [LICENSE](LICENSE)  
 > **Version:** `0.4.1` | **Windows Product & Installer:** `FIRMA` / `FIRMA Studio` (`id.ac.universitaspertamina.firma`)
 
 ---

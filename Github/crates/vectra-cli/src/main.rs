@@ -1,6 +1,6 @@
 //! VECTRA™ v0.4.1 (Developed by FIRMA®) — Commercial Optimization Compiler & CLI (`vectrac.exe`)
 //! Verified Enterprise Computation, Telemetry & Reasoning Architecture
-//! Copyright © 2026 Muhammad Abdillah. All Rights Reserved.
+//! Copyright © 2026 Muhammad Abdillah. Licensed under the MIT License.
 
 use std::io::{self, BufRead, Read, Write};
 use std::path::PathBuf;
@@ -340,7 +340,7 @@ fn dispatch(cmd: Commands) {
             println!("VECTRA™ v0.4.1-enterprise (Developed by FIRMA®)");
             println!("Acronym : Verified Enterprise Computation, Telemetry & Reasoning Architecture");
             println!("Author  : Muhammad Abdillah — Electrical Engineering, Universitas Pertamina");
-            println!("License : Proprietary Commercial Software (Closed-Source)");
+            println!("License : MIT");
             println!("Pipeline: Structure Analysis -> Solver Selection -> Execution -> Residual & Gap Check -> Conflict Diagnosis -> Summary");
             println!("Solvers : 20 FOSI Backends (RAHPR_LP, RAHPR_MILP, Clarabel, FIRMA_Native, HiGHS, Ipopt, Gurobi, CPLEX, Xpress, COPT, MOSEK, KNITRO, CONOPT, SCIP, CBC, GLPK, BARON, SHOT, Bonmin, NVIDIA cuOpt)");
         }

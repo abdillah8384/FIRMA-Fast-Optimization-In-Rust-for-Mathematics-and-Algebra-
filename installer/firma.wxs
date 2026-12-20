@@ -37,8 +37,8 @@
       <Component Id="AgentsMd" Guid="91A42C10-1F82-4A9E-8C22-040000000003">
         <File Id="agents_md" Source="dist\staging\AGENTS.md" KeyPath="yes" />
       </Component>
-      <Component Id="LicenseCommercialMd" Guid="91A42C10-1F82-4A9E-8C22-040000000004">
-        <File Id="license_commercial_md" Source="dist\staging\LICENSE-COMMERCIAL.md" KeyPath="yes" />
+      <Component Id="LicenseMd" Guid="91A42C10-1F82-4A9E-8C22-040000000004">
+        <File Id="license_md" Source="dist\staging\LICENSE" KeyPath="yes" />
       </Component>
     </ComponentGroup>
 
