@@ -2,11 +2,11 @@
 
 [package]
 name = "firma-studio"
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
 license = "MIT"
-description = "FIRMA Studio v0.4.1 — Algebraic Mathematical Optimization IDE"
+description = "FIRMA Studio v0.4.2 — Algebraic Mathematical Optimization IDE"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
@@ -14,9 +14,9 @@ tauri-build = { version = "2", features = [] }
 [dependencies]
 tauri = { version = "2", features = [] }
 tauri-plugin-dialog = "2"
-firma-syntax = { path = "../../../crates/firma-syntax" }
-firma-ir = { path = "../../../crates/firma-ir" }
-firma-fosi = { path = "../../../crates/firma-fosi" }
+firma-syntax = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-syntax" }
+firma-ir = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-ir" }
+firma-fosi = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-fosi" }
 firma-agents = { path = "../../crates/firma-agents" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
@@ -24,10 +24,10 @@ dirs = "5.0"
 ureq = { version = "2.10", features = ["json"] }
 
 [patch.crates-io]
-blas = { path = "../../../crates/blas-shim/blas" }
-lapack = { path = "../../../crates/blas-shim/lapack" }
-blas-src = { path = "../../../crates/blas-shim/blas-src" }
-lapack-src = { path = "../../../crates/blas-shim/lapack-src" }
+blas = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/blas" }
+lapack = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/lapack" }
+blas-src = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/blas-src" }
+lapack-src = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/lapack-src" }
 
 [profile.release]
 opt-level = 3

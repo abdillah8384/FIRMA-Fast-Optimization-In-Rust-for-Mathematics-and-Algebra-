@@ -462,7 +462,7 @@ checksum = "c6e8948ce679d00a02a94739ea185595dca7118ed04feb991127e443bd3d761f"
 
 [[package]]
 name = "firma-agents"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -471,7 +471,7 @@ dependencies = [
 
 [[package]]
 name = "firma-bilevel"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -479,7 +479,7 @@ dependencies = [
 
 [[package]]
 name = "firma-cli"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "clap",
  "firma-agents",
@@ -506,7 +506,7 @@ dependencies = [
 
 [[package]]
 name = "firma-global-minlp"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "serde",
 ]
@@ -1065,7 +1065,7 @@ dependencies = [
 
 [[package]]
 name = "vectra-cli"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "clap",
  "firma-agents",

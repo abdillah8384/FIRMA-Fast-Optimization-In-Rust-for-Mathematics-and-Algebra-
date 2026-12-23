@@ -2,7 +2,7 @@
 // Power-Gas Nexus SCUC — Case 3: Conventional + Wind 1000 MW + ESS (EXACT MINLP)
 // IEEE 24-Bus + Belgian 20-Node Gas Network
 // 100% GAMS-faithful conversion of Case3_Konvensional_PLTB_REVB_1000.gms
-// Solved directly with FIRMA's native Rust DICOPT solver (`FIRMA_DICOPT`).
+// Solved directly with FIRMA's native Rust Outer-Approximation MINLP solver (`Rust_MINLP_OA`).
 //
 // GAMS fidelity fixes included:
 //   1. SOC[b, 24] == SOC0[b] (= 0.16 * SOCMax[b] / Sbase) overrides the 0.2*SOCMax
@@ -303,9 +303,9 @@ subject to
 
 end
 
-solve PowerGasNexus_Case3_PLTB_REVB_1000_DICOPT with FIRMA_DICOPT { stop: 1, maxcycles: 20, mip_gap: 0.0001, time_limit: 120 }
+solve PowerGasNexus_Case3_PLTB_REVB_1000_DICOPT with Rust_MINLP_OA { stop: 1, maxcycles: 20, mip_gap: 0.0001, time_limit: 120 }
 
-plot stacked Pg[g, t] * Sbase over t in T by g in G { title: "Case 3 (FIRMA_DICOPT): Generator Dispatch", xlabel: "Hour (t)", ylabel: "Active Power (MW)" }
-plot line sum[b in B] (Pw[b, t] * Sbase) as "Wind Dispatch (MW)", sum[b in B] (Pwc[b, t] * Sbase) as "Wind Curtailment (MW)" over t in T { title: "Case 3 (FIRMA_DICOPT): Wind Dispatch & Curtailment", xlabel: "Hour (t)", ylabel: "Power (MW)" }
-plot line sum[b in B | SOCMax[b] > 0] (SOC[b, t] * Sbase) as "Total ESS SOC (MWh)" over t in T { title: "Case 3 (FIRMA_DICOPT): Battery ESS State of Charge", xlabel: "Hour (t)", ylabel: "Energy (MWh)" }
-plot area EC_t[t] as "Electric Cost ($)", Gc_t[t] as "Gas Cost ($)" over t in T { title: "Case 3 (FIRMA_DICOPT): Hourly Operating Cost", xlabel: "Hour (t)", ylabel: "Cost ($)" }
+plot stacked Pg[g, t] * Sbase over t in T by g in G { title: "Case 3 (Rust_MINLP_OA): Generator Dispatch", xlabel: "Hour (t)", ylabel: "Active Power (MW)" }
+plot line sum[b in B] (Pw[b, t] * Sbase) as "Wind Dispatch (MW)", sum[b in B] (Pwc[b, t] * Sbase) as "Wind Curtailment (MW)" over t in T { title: "Case 3 (Rust_MINLP_OA): Wind Dispatch & Curtailment", xlabel: "Hour (t)", ylabel: "Power (MW)" }
+plot line sum[b in B | SOCMax[b] > 0] (SOC[b, t] * Sbase) as "Total ESS SOC (MWh)" over t in T { title: "Case 3 (Rust_MINLP_OA): Battery ESS State of Charge", xlabel: "Hour (t)", ylabel: "Energy (MWh)" }
+plot area EC_t[t] as "Electric Cost ($)", Gc_t[t] as "Gas Cost ($)" over t in T { title: "Case 3 (Rust_MINLP_OA): Hourly Operating Cost", xlabel: "Hour (t)", ylabel: "Cost ($)" }

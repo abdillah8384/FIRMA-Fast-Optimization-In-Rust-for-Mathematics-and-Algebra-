@@ -2,10 +2,10 @@ use serde::{Deserialize, Serialize};
 use std::path::PathBuf;
 use std::process::{Command, Stdio};
 use std::sync::atomic::{AtomicU64, Ordering};
-use std::sync::OnceLock;
+use std::sync::{Mutex, OnceLock};
 use tauri::{AppHandle, WebviewUrl, WebviewWindowBuilder};
 
-static CACHED_PY: OnceLock<Option<(String, String, Vec<PythonVizLibInfo>)>> = OnceLock::new();
+static CACHED_PY: OnceLock<Mutex<Option<Option<(String, String, Vec<PythonVizLibInfo>)>>>> = OnceLock::new();
 static CACHED_R: OnceLock<Option<(String, String, bool)>> = OnceLock::new();
 static UNDOCK_COUNTER: AtomicU64 = AtomicU64::new(1);
 
@@ -525,7 +525,128 @@ if (requireNamespace("ggplot2", quietly = TRUE)) {
 "##;
 
 fn probe_python_env_cached() -> Option<(String, String, Vec<PythonVizLibInfo>)> {
-    CACHED_PY.get_or_init(probe_python_env).clone()
+    let lock = CACHED_PY.get_or_init(|| Mutex::new(None));
+    let mut guard = lock.lock().unwrap();
+    if let Some(ref cached) = *guard {
+        return cached.clone();
+    }
+    let fresh = probe_python_env();
+    *guard = Some(fresh.clone());
+    fresh
+}
+
+fn clear_python_env_cache() {
+    if let Some(lock) = CACHED_PY.get() {
+        if let Ok(mut guard) = lock.lock() {
+            *guard = None;
+        }
+    }
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct PythonInstallResult {
+    pub ok: bool,
+    pub lib_id: String,
+    pub message: String,
+}
+
+const ALLOWED_PY_VIZ_PACKAGES: &[&str] = &["matplotlib", "seaborn", "plotly", "bokeh", "pygal"];
+
+#[tauri::command]
+pub async fn refresh_python_viz_status() -> PythonVizStatus {
+    tauri::async_runtime::spawn_blocking(|| {
+        clear_python_env_cache();
+        check_python_matplotlib_sync()
+    })
+    .await
+    .unwrap_or_else(|_| PythonVizStatus {
+        available: true,
+        python_cmd: String::new(),
+        python_version: String::new(),
+        matplotlib_version: String::new(),
+        libraries: vec![],
+        message: "Rust Native SVG ready".to_string(),
+    })
+}
+
+#[tauri::command]
+pub async fn install_python_viz_library(lib_id: String) -> Result<PythonInstallResult, String> {
+    tauri::async_runtime::spawn_blocking(move || {
+        let lower = lib_id.trim().to_ascii_lowercase();
+        let packages: Vec<&str> = if lower == "all" {
+            ALLOWED_PY_VIZ_PACKAGES.to_vec()
+        } else if let Some(&pkg) = ALLOWED_PY_VIZ_PACKAGES.iter().find(|&&p| p == lower) {
+            vec![pkg]
+        } else {
+            return Err(format!("Unsupported Python visualization library '{lib_id}'"));
+        };
+
+        let Some((py_exe, _, _)) = probe_python_env_cached() else {
+            return Err(
+                "Python was not found on this system. Download Python from https://www.python.org/downloads/ (check 'Add python.exe to PATH'), then click Re-Scan."
+                    .to_string(),
+            );
+        };
+
+        let mut args = vec!["-m", "pip", "install", "--user"];
+        args.extend(packages.iter().copied());
+        let output = make_cmd(&py_exe)
+            .args(&args)
+            .stdin(Stdio::null())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .output()
+            .map_err(|e| format!("Failed to run pip install: {e}"))?;
+
+        clear_python_env_cache();
+        if output.status.success() {
+            Ok(PythonInstallResult {
+                ok: true,
+                lib_id,
+                message: format!("Installed {} via pip.", packages.join(", ")),
+            })
+        } else {
+            let err_txt = String::from_utf8_lossy(&output.stderr);
+            let tail = err_txt.lines().rev().take(3).collect::<Vec<_>>().into_iter().rev().collect::<Vec<_>>().join(" | ");
+            Err(format!("pip install failed: {tail}"))
+        }
+    })
+    .await
+    .map_err(|e| format!("Python install task error: {e}"))?
+}
+
+#[tauri::command]
+pub async fn uninstall_python_viz_library(lib_id: String) -> Result<PythonInstallResult, String> {
+    tauri::async_runtime::spawn_blocking(move || {
+        let lower = lib_id.trim().to_ascii_lowercase();
+        let Some(&pkg) = ALLOWED_PY_VIZ_PACKAGES.iter().find(|&&p| p == lower) else {
+            return Err(format!("Unsupported Python visualization library '{lib_id}'"));
+        };
+        let Some((py_exe, _, _)) = probe_python_env_cached() else {
+            return Err("Python not found on system.".to_string());
+        };
+        let output = make_cmd(&py_exe)
+            .args(["-m", "pip", "uninstall", "-y", pkg])
+            .stdin(Stdio::null())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .output()
+            .map_err(|e| format!("Failed to run pip uninstall: {e}"))?;
+
+        clear_python_env_cache();
+        if output.status.success() {
+            Ok(PythonInstallResult {
+                ok: true,
+                lib_id,
+                message: format!("Removed {pkg} via pip."),
+            })
+        } else {
+            let err_txt = String::from_utf8_lossy(&output.stderr);
+            Err(format!("pip uninstall failed: {}", err_txt.trim()))
+        }
+    })
+    .await
+    .map_err(|e| format!("Python uninstall task error: {e}"))?
 }
 
 fn find_rscript_cached() -> Option<(String, String, bool)> {

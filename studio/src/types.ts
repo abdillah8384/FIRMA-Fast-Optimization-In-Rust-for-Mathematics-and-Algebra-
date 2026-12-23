@@ -22,8 +22,7 @@ export type CommercialVendor =
   | "Xpress"
   | "Copt"
   | "Mosek"
-  | "Knitro"
-  | "Conopt";
+  | "Knitro";
 
 export interface SolverInfo {
   id: string;
@@ -34,6 +33,31 @@ export interface SolverInfo {
   supported_classes: ProblemClass[];
   dll_path: string | null;
   description: string;
+}
+
+export interface SolverCatalogEntry {
+  id: string;
+  name: string;
+  category: "open_source" | "commercial";
+  license: string;
+  capabilities: string;
+  usage_example: string;
+  note: string;
+  website_url: string;
+  download_url: string;
+  can_auto_download: boolean;
+  installed: boolean;
+  installed_path: string | null;
+  can_remove: boolean;
+  binary_hint: string;
+}
+
+export interface SolverActionResult {
+  ok: boolean;
+  solver_id: string;
+  message: string;
+  installed_path: string | null;
+  elapsed_ms: number | null;
 }
 
 export interface BridgeConfig {

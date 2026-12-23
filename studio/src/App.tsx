@@ -25,6 +25,7 @@ import {
   Save,
   Scissors,
   Sigma,
+  Sparkles,
   Sun,
   Terminal,
   X,
@@ -48,9 +49,10 @@ import { BridgeModal } from "./components/BridgeModal";
 import { AboutModal } from "./components/AboutModal";
 import { UpdateModal, UpdateInfo } from "./components/UpdateModal";
 import { AgentPipelinePanel } from "./components/AgentPipelinePanel";
+import { AiChatPanel } from "./components/AiChatPanel";
 import { UndockedPlotViewer } from "./components/UndockedPlotViewer";
 
-type RightTab = "charts" | "latex" | "data" | "solution" | "agent" | "solvers";
+type RightTab = "charts" | "latex" | "data" | "solution" | "agent" | "solvers" | "ai";
 
 /** One open file (editor tab). */
 interface EditorDoc {
@@ -1274,7 +1276,8 @@ plot bar x[i] { title: "Solution" }
               { id: "data", label: "CSV / Excel Data", icon: FileSpreadsheet },
               { id: "solution", label: "Solution & Console", icon: Terminal },
               { id: "agent", label: "Solver Pipeline", icon: Activity },
-              { id: "solvers", label: "Solvers & DLL Plugins", icon: Cpu },
+              { id: "solvers", label: "Solvers & 234+ Packages", icon: Cpu },
+              { id: "ai", label: "AI Tools", icon: Sparkles },
             ].map((t) => {
               const Icon = t.icon;
               const active = rightTab === t.id;
@@ -1358,6 +1361,20 @@ plot bar x[i] { title: "Solution" }
                 dark={dark}
               />
             )}
+            {rightTab === "ai" && (
+              <AiChatPanel
+                currentCode={code}
+                onApplyCode={(nextCode) =>
+                  setDocs((ds) =>
+                    ds.map((d) =>
+                      d.id === activeIdRef.current ? { ...d, code: nextCode } : d
+                    )
+                  )
+                }
+                dataset={dataset}
+                dark={dark}
+              />
+            )}
           </div>
         </section>
       </main>
@@ -1376,7 +1393,7 @@ plot bar x[i] { title: "Solution" }
         </div>
         <div className="flex items-center gap-3 font-mono">
           <span>FOSI Solvers Ready: {solvers.filter((s) => s.available).length}/{solvers.length}</span>
-          <span>FIRMA v0.4.1</span>
+          <span>FIRMA v0.4.2</span>
         </div>
       </footer>
 

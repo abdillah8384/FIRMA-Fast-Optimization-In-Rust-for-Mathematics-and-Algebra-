@@ -4,6 +4,7 @@
 mod py_viz;
 mod security;
 mod self_heal;
+mod solver_manager;
 mod updater;
 
 use std::io::{BufRead, BufReader};
@@ -724,20 +725,17 @@ impl Default for GptConfig {
         if let Ok(k) = std::env::var("ANTHROPIC_API_KEY") {
             if !k.is_empty() { provider_keys.insert("claude".into(), k); }
         }
-        if let Ok(k) = std::env::var("GITHUB_TOKEN") {
-            if !k.is_empty() { provider_keys.insert("copilot".into(), k); }
-        }
         if let Ok(k) = std::env::var("GEMINI_API_KEY").or_else(|_| std::env::var("GOOGLE_API_KEY")) {
-            if !k.is_empty() { provider_keys.insert("antigravity".into(), k); }
+            if !k.is_empty() { provider_keys.insert("gemini".into(), k); }
         }
-        if let Ok(k) = std::env::var("OPENCODE_API_KEY") {
-            if !k.is_empty() { provider_keys.insert("opencode".into(), k); }
+        if let Ok(k) = std::env::var("XAI_API_KEY") {
+            if !k.is_empty() { provider_keys.insert("grok".into(), k); }
         }
         Self {
-            provider: "gpt".to_string(),
-            api_key: provider_keys.get("gpt").cloned().unwrap_or_default(),
-            base_url: "https://api.openai.com/v1".to_string(),
-            model: "gpt-4o".to_string(),
+            provider: "gemini".to_string(),
+            api_key: provider_keys.get("gemini").cloned().unwrap_or_default(),
+            base_url: "https://generativelanguage.googleapis.com/v1beta/openai".to_string(),
+            model: "gemini-4-neon".to_string(),
             temperature: 0.2,
             provider_keys,
             provider_urls: std::collections::HashMap::new(),
@@ -822,12 +820,14 @@ fn send_ai_request_streaming(
             .iter()
             .map(|m| serde_json::json!({ "role": m.role, "content": m.content }))
             .collect();
+        let use_stream = stream_enabled && app.is_some();
         let body = serde_json::json!({
             "model": config.model,
             "max_tokens": 4096,
             "temperature": config.temperature,
             "system": system_prompt,
             "messages": anth_msgs,
+            "stream": use_stream,
         });
         let resp = agent
             .post(&url)
@@ -839,6 +839,37 @@ fn send_ai_request_streaming(
                 ureq::Error::Status(code, r) => format!("Claude API HTTP {code}: {}", r.into_string().unwrap_or_default()),
                 other => format!("Claude API connection error: {other}"),
             })?;
+        if use_stream {
+            let reader = BufReader::new(resp.into_reader());
+            let mut full = String::new();
+            for line_res in reader.lines() {
+                if AI_CANCEL_FLAG.load(Ordering::Relaxed) {
+                    break;
+                }
+                let Ok(line) = line_res else { break };
+                let trimmed = line.trim();
+                if !trimmed.starts_with("data:") {
+                    continue;
+                }
+                let data = trimmed.trim_start_matches("data:").trim();
+                if let Ok(val) = serde_json::from_str::<serde_json::Value>(data) {
+                    if val["type"].as_str() == Some("content_block_delta") {
+                        if let Some(delta) = val["delta"]["text"].as_str() {
+                            if !delta.is_empty() {
+                                full.push_str(delta);
+                                if let Some(a) = app {
+                                    let _ = a.emit("ai-stream-chunk", delta);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if full.is_empty() {
+                return Err("Claude returned an empty response.".to_string());
+            }
+            return Ok(full);
+        }
         let val: serde_json::Value = resp.into_json().map_err(|e| format!("Invalid JSON response: {e}"))?;
         let text = val["content"]
             .as_array()
@@ -1002,7 +1033,7 @@ async fn ask_gpt_assistant(
                 String::new()
             };
             format!(
-                "You are FIRMA v0.4.0 (FIRMA) coding assistant. Write clean, runnable `.frm` code inside ```firma ... ```.\n\
+                "You are FIRMA v0.4.2 coding assistant. Write clean, runnable `.frm` code inside ```firma ... ```.\n\
                  Syntax (one statement per line, no semicolons):\n\
                  model Name\nsets\n  G = 1..5\n  T = 1..24\nparams\n  c[G] = [10,20,30,40,50]\nvars\n  p[G,T] >= 0\n  u[G,T] binary\n\
                  minimize Cost:\n  sum[g in G, t in T] c[g]*p[g,t]\nsubject to\n  Bal[t in T]: sum[g in G] p[g,t] == d[t]\n  Ramp[g in G, t in T | t > 1]: -ru[g] <= p[g,t] - p[g,t-1] <= ru[g]\nend\n\
@@ -1012,9 +1043,9 @@ async fn ask_gpt_assistant(
         } else {
             let compact_code = compact_code_for_ai(&current_code, 10000);
             format!(
-                "You are FIRMA Studio v0.4.0 (FIRMA) AI Tools — an expert mathematical optimization professor and FIRMA language architect.\n\
+                "You are FIRMA Studio v0.4.2 AI Tools — an expert mathematical optimization professor and FIRMA language architect.\n\
                  FIRMA (.frm) is a declarative mathematical optimization language supporting:\n\
-                 - Multi-file composition (v0.2.2): include \"other.frm\" or import \"other.frm\" as Alias; cross-model references Alias.x[i] and Alias.objective.\n\
+                 - Multi-file composition: include \"other.frm\" or import \"other.frm\" as Alias; cross-model references Alias.x[i] and Alias.objective.\n\
                  model Name\nsets\n  G = {{coal, gas}}   T = 1..24   H = csv(\"data/f.csv\", \"col\")\nparams\n  f = 90   c[G] = [1, 2]\nvars\n  p[G,T] >= 0   u[G,T] binary   n[G] integer\n\
                  minimize Cost:\n  sum[g in G, t in T] c[g]*p[g,t]\nsubject to\n  Bal[t in T]: sum[g in G] p[g,t] == d[t]\n  SOC: norm2(x, y) <= t   PSD: X >=_psd 0\nend\n\
                  solve Name\nplot line p[g,t] over t in T by g {{ title: \"Result\" }}\n\
@@ -1060,6 +1091,9 @@ fn main() {
             ask_gpt_assistant,
             cancel_ai_stream,
             py_viz::check_python_matplotlib,
+            py_viz::refresh_python_viz_status,
+            py_viz::install_python_viz_library,
+            py_viz::uninstall_python_viz_library,
             py_viz::open_matplotlib_window,
             py_viz::render_matplotlib_image,
             py_viz::export_matplotlib_file,
@@ -1069,6 +1103,14 @@ fn main() {
             updater::open_update_url,
             self_heal::run_self_diagnostics,
             self_heal::auto_repair_bugs,
+            solver_manager::get_solver_catalog,
+            solver_manager::download_and_install_solver,
+            solver_manager::locate_solver_binary,
+            solver_manager::remove_installed_solver,
+            solver_manager::test_installed_solver,
+            solver_manager::check_ecosystem_packages,
+            solver_manager::install_ecosystem_package,
+            solver_manager::uninstall_ecosystem_package,
             verify_file_integrity,
         ])
         .run(tauri::generate_context!())

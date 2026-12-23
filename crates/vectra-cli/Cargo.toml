@@ -1,10 +1,10 @@
 [package]
 name = "vectra-cli"
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
 license = "MIT"
-description = "VECTRA™ v0.4.1 (Developed by FIRMA®) — Commercial Mathematical Optimization Compiler & CLI"
+description = "VECTRA™ v0.4.2 (Developed by FIRMA®) — Commercial Mathematical Optimization Compiler & CLI"
 
 [[bin]]
 name = "vectrac"
@@ -13,7 +13,7 @@ path = "src/main.rs"
 [dependencies]
 clap = { workspace = true }
 firma-agents = { path = "../firma-agents" }
-firma-syntax = { path = "../../../crates/firma-syntax" }
-firma-ir = { path = "../../../crates/firma-ir" }
-firma-fosi = { path = "../../../crates/firma-fosi" }
+firma-syntax = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-syntax" }
+firma-ir = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-ir" }
+firma-fosi = { path = "../../../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/firma-fosi" }
 serde_json = { workspace = true }

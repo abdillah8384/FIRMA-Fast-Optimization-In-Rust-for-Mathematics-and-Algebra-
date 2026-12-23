@@ -111,9 +111,9 @@ pub fn route_solver(fp: &ModelFingerprint, available_solvers: &[String]) -> Solv
                     rationale: "Embedded pure-Rust non-convex disjunctive linear B&B solver.".into(),
                 });
             }
-            if has("FIRMA_StochasticDE") {
+            if has("Rust_Stochastic") {
                 ranked.push(SolverCandidate {
-                    solver_id: "FIRMA_StochasticDE".into(),
+                    solver_id: "Rust_Stochastic".into(),
                     score: 68.0,
                     rationale: "Embedded pure-Rust two-stage convex stochastic EV/CVaR solver.".into(),
                 });
@@ -127,12 +127,12 @@ pub fn route_solver(fp: &ModelFingerprint, available_solvers: &[String]) -> Solv
                 ("HEXALY", 93.0, "Commercial global LP/MILP/MINLP & routing/scheduling optimizer."),
                 ("SEEKER", 91.0, "Commercial InsideOpt primal solver for MILP/MINLP/multi-objective."),
                 ("HiGHS", 90.0, "Best-in-class open-source in-process MILP solver."),
-                ("FIRMA_CPLEX", 89.0, "Native Rust CPLEX-style Presolve + Cover Cuts + Branch-and-Cut solver."),
+                ("Rust_MIP_MIQP", 89.0, "Native Rust Presolve + Cover Cuts + Branch-and-Cut MILP/MIQP solver."),
                 ("cuOpt", 88.0, "Open-source Apache-2.0 NVIDIA GPU-accelerated MILP (beta)."),
                 ("RAHPR_MILP", 84.0, "Embedded pure-Rust Zero-Copy Delta B&B MILP solver."),
                 ("SCIP", 82.0, "AMPL-MP driver fallback for MILP/MIQP."),
                 ("FIRMA_MISOCP", 81.5, "Pure-Rust Clarabel.rs Mixed-Integer Conic/QP B&B solver."),
-                ("FIRMA_DICOPT", 81.0, "Built-in native Rust DICOPT OA/ER/AP (HiGHS + Ipopt) solver for MIQP."),
+                ("Rust_MINLP_OA", 81.0, "Built-in native Rust Outer-Approximation (HiGHS + Ipopt) solver for MIQP/MINLP."),
                 ("FIRMA_MINLP", 80.0, "Built-in OA/ER-P (HiGHS + Ipopt) solver for MIQP."),
                 ("SYMPHONY", 79.0, "Open-source COIN-OR parallel MILP branch-and-cut (EPL-2.0)."),
                 ("CBC", 77.0, "Open-source COIN-OR Branch-and-Cut MILP (EPL-2.0)."),
@@ -192,7 +192,7 @@ pub fn route_solver(fp: &ModelFingerprint, available_solvers: &[String]) -> Solv
                 ("MOSEK", 97.0, "Native commercial MISOCP branch-and-bound."),
                 ("Gurobi", 96.0, "Native commercial MISOCP solver."),
                 ("FIRMA_MISOCP", 92.0, "Pure-Rust Clarabel.rs Mixed-Integer Conic/SDP Branch-and-Bound."),
-                ("FIRMA_CPLEX", 90.0, "Native Rust CPLEX-style Presolve + Conic/MIP Branch-and-Cut."),
+                ("Rust_MIP_MIQP", 90.0, "Native Rust Presolve + Conic/MIP Branch-and-Cut."),
                 ("HiGHS", 88.0, "Outer-Approximation polyhedral tangent bridge -> HiGHS MILP."),
             ] {
                 if has(id) {
@@ -209,11 +209,10 @@ pub fn route_solver(fp: &ModelFingerprint, available_solvers: &[String]) -> Solv
                 ("KNITRO", 97.0, "Commercial large-scale NLP interior-point / SQP."),
                 ("MadNLP", 95.0, "Open-source MIT GPU/HPC interior-point NLP solver (cuDSS)."),
                 ("Ipopt", 94.0, "In-process C-API MUMPS IPM paired with FIRMA SoA batched AD."),
-                ("FIRMA_CONOPT", 92.5, "Pure-Rust CONOPT-style Phase-I Feasibility Restoration + ALM-LBFGS NLP."),
+                ("Rust_NLP", 92.5, "Pure-Rust Phase-I Feasibility Restoration + ALM-LBFGS NLP solver."),
                 ("FIRMA_ConvexNLP", 92.0, "Embedded pure-Rust convex NLP penalty-continuation Armijo solver (zero external install)."),
-                ("FIRMA_MSNLP", 91.5, "Native Rust Multi-Start Halton Global NLP solver (LGO/MSNLP-style)."),
-                ("FIRMA_NLPEC", 91.2, "Native Rust Scholtes Homotopy MPEC/Complementarity NLP solver."),
-                ("CONOPT", 91.0, "Commercial GRG solver for smooth NLPs."),
+                ("Rust_Global_NLP", 91.5, "Native Rust Multi-Start Halton Global NLP/QP solver."),
+                ("Rust_MPEC_NLP", 91.2, "Native Rust Scholtes Homotopy MPEC/Complementarity NLP solver."),
             ] {
                 if has(id) {
                     ranked.push(SolverCandidate {
@@ -226,18 +225,16 @@ pub fn route_solver(fp: &ModelFingerprint, available_solvers: &[String]) -> Solv
         }
         ProblemClass::Minlp => {
             for (id, score, why) in [
-                ("BARON", 97.0, "Global deterministic MINLP branch-and-reduce."),
                 ("HEXALY", 94.0, "Commercial global MINLP, routing, and scheduling optimizer."),
                 ("SCIP", 92.0, "Spatial branch-and-bound MINLP solver."),
                 ("SEEKER", 91.5, "Commercial InsideOpt primal MINLP & multi-objective solver."),
-                ("FIRMA_GlobalSBB", 91.0, "Embedded pure-Rust global Spatial B&B with McCormick envelopes & Weymouth FBBT (zero external install)."),
+                ("Rust_Global_MINLP", 91.0, "Embedded pure-Rust global Spatial B&B with McCormick envelopes & FBBT."),
                 ("Couenne", 90.0, "Open-source COIN-OR global nonconvex MINLP spatial B&B (EPL-2.0)."),
-                ("SHOT", 89.0, "Extended supporting hyperplane convex MINLP solver."),
-                ("FIRMA_ESH", 88.5, "Embedded pure-Rust Extended Supporting Hyperplane (SHOT-style) MINLP solver."),
-                ("FIRMA_ECP", 88.0, "Embedded pure-Rust Extended Cutting Plane (ALPHAECP-style) MINLP solver."),
-                ("FIRMA_DICOPT", 87.5, "Built-in native Rust DICOPT OA/ER/AP MINLP solver (HiGHS MILP + Ipopt NLP, nonconvex stop-on-worsening)."),
-                ("FIRMA_SBB", 87.2, "Built-in native Rust SBB Nonlinear Branch-and-Bound MINLP solver."),
-                ("FIRMA_NLPEC", 87.1, "Built-in native Rust Scholtes Homotopy MPEC/MINLP solver."),
+                ("Rust_MINLP_ESH", 88.5, "Embedded pure-Rust Extended Supporting Hyperplane MINLP/MIQP solver."),
+                ("Rust_MINLP_ECP", 88.0, "Embedded pure-Rust Extended Cutting Plane MINLP/MIQP solver."),
+                ("Rust_MINLP_OA", 87.5, "Built-in native Rust Outer-Approximation MINLP/MIQP solver (HiGHS MILP + Ipopt NLP)."),
+                ("Rust_MINLP_BB", 87.2, "Built-in native Rust Nonlinear Branch-and-Bound MINLP/MIQP solver."),
+                ("Rust_MPEC_NLP", 87.1, "Built-in native Rust Scholtes Homotopy MPEC/MINLP solver."),
                 ("FIRMA_MINLP", 87.0, "Built-in native OA/ER-P MINLP solver (HiGHS MILP + Ipopt NLP, zero external install)."),
                 ("Bonmin", 85.0, "Open-source COIN-OR convex MINLP solver (EPL-2.0) via MP driver."),
                 ("Timefold", 75.0, "Open-source Apache-2.0 constraint solver for scheduling & routing."),

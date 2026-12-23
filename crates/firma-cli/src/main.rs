@@ -36,7 +36,7 @@ use firma_bilevel::{
 #[command(
     name = "firmac",
     version = env!("CARGO_PKG_VERSION"),
-    about = "FIRMA v0.4.1 — Fast Optimization in Rust for Mathematics and Algebra\nCopyright (c) 2026 Muhammad Abdillah — Electrical Engineering Study Program, Universitas Pertamina"
+    about = "FIRMA v0.5.0 — Fast Optimization in Rust for Mathematics and Algebra\nCopyright (c) 2026 Muhammad Abdillah — Electrical Engineering Study Program, Universitas Pertamina"
 )]
 struct Cli {
     #[command(subcommand)]
@@ -161,10 +161,10 @@ fn dispatch(cmd: Commands) {
             println!("Name    : Fast Optimization in Rust for Mathematics and Algebra");
             println!("Author  : Muhammad Abdillah — Electrical Engineering, Universitas Pertamina");
             println!("License : MIT");
-            println!("Native  : RAHPR_LP, RAHPR_MILP, FIRMA_MINLP, Clarabel, FIRMA_Native");
-            println!("Free/OS : HiGHS, Ipopt, SCIP, CBC, Clp, SYMPHONY, GLPK, Bonmin, Couenne, SHOT, SCS, OSQP");
+            println!("Native  : RAHPR_LP, RAHPR_MILP, Rust_MIP_MIQP, Rust_NLP, Rust_Global_NLP, Rust_MPEC_NLP, Rust_MINLP_OA, Rust_MINLP_BB, Rust_MINLP_ECP, Rust_MINLP_ESH, Rust_Global_MINLP, Rust_Stochastic, FIRMA_MISOCP, FIRMA_MINLP, Clarabel, FIRMA_Native");
+            println!("Free/OS : HiGHS, Ipopt, SCIP, CBC, Clp, SYMPHONY, GLPK, Bonmin, Couenne, SCS, OSQP");
             println!("GPU     : NVIDIA cuOpt (Apache-2.0), cuPDLP / cuPDLPx (MIT), MadNLP (MIT)");
-            println!("Comml.  : Gurobi, CPLEX, Xpress, COPT, MOSEK, KNITRO, CONOPT, BARON");
+            println!("Comml.  : Gurobi, CPLEX, Xpress, COPT, MOSEK, KNITRO");
         }
         Commands::PipelineDemo { model, audience } => {
             let now_epoch = current_epoch_secs();
@@ -240,8 +240,11 @@ fn dispatch(cmd: Commands) {
                 decomposable_blocks: 1,
             };
             let avail: Vec<String> = [
-                "RAHPR_LP", "RAHPR_MILP", "FIRMA_MINLP", "Clarabel", "HiGHS", "Ipopt", "Gurobi", "MOSEK",
-                "SCIP", "CBC", "Clp", "SYMPHONY", "Bonmin", "Couenne", "SHOT", "SCS", "OSQP",
+                "RAHPR_LP", "RAHPR_MILP", "Rust_MIP_MIQP", "Rust_NLP", "Rust_Global_NLP",
+                "Rust_MPEC_NLP", "Rust_MINLP_OA", "Rust_MINLP_BB", "Rust_MINLP_ECP",
+                "Rust_MINLP_ESH", "Rust_Global_MINLP", "Rust_Stochastic", "FIRMA_MISOCP",
+                "FIRMA_MINLP", "Clarabel", "HiGHS", "Ipopt", "Gurobi", "MOSEK",
+                "SCIP", "CBC", "Clp", "SYMPHONY", "Bonmin", "Couenne", "SCS", "OSQP",
                 "cuOpt", "cuPDLP", "MadNLP",
             ]
             .iter()

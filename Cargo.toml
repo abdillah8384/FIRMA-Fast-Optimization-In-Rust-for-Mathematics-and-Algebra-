@@ -9,7 +9,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 authors = ["Muhammad Abdillah <Electrical Engineering Study Program - Universitas Pertamina>"]
 license = "MIT"
@@ -28,10 +28,10 @@ dirs = "5.0"
 clap = { version = "4.5", features = ["derive"] }
 
 [patch.crates-io]
-blas = { path = "../crates/blas-shim/blas" }
-lapack = { path = "../crates/blas-shim/lapack" }
-blas-src = { path = "../crates/blas-shim/blas-src" }
-lapack-src = { path = "../crates/blas-shim/lapack-src" }
+blas = { path = "../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/blas" }
+lapack = { path = "../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/lapack" }
+blas-src = { path = "../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/blas-src" }
+lapack-src = { path = "../../FIRMA_Fixed_Name/MPC_Journal/Siap_Publish/Updated_FIRMA_Software/crates/blas-shim/lapack-src" }
 
 [profile.release]
 opt-level = 3

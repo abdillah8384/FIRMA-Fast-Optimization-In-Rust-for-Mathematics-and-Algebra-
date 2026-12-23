@@ -60,7 +60,7 @@ pub fn handle_mcp_v4_jsonrpc(req: &Value) -> Value {
                     },
                     {
                         "name": "firma_compare_syntax",
-                        "description": "Return key syntactic & architectural differences between FIRMA v0.4.1 and Pyomo, JuMP, AIMMS, AMPL, GAMS, PuLP, or MATLAB.",
+                        "description": "Return key syntactic & architectural differences between FIRMA v0.5.0 and Pyomo, JuMP, AIMMS, AMPL/AMPL AI, GAMS, PuLP, or MATLAB.",
                         "inputSchema": {
                             "type": "object",
                             "properties": {
@@ -71,7 +71,7 @@ pub fn handle_mcp_v4_jsonrpc(req: &Value) -> Value {
                     },
                     {
                         "name": "firma_harness2_validate",
-                        "description": "Validate a Harness² c1..c8 component tree (skills, sub_agents, scripts, plugins, hooks.json) against the FIRMA v0.4.1 editable surface.",
+                        "description": "Validate a Harness² c1..c8 component tree (skills, sub_agents, scripts, plugins, hooks.json) against the FIRMA v0.5.0 editable surface.",
                         "inputSchema": {
                             "type": "object",
                             "properties": {
@@ -136,7 +136,7 @@ pub fn handle_mcp_v4_jsonrpc(req: &Value) -> Value {
                         .and_then(|v| v.as_str())
                         .unwrap_or("GAMS");
                     json!({
-                        "firma_v041": "Native AOT Rust (<5 ms startup), zero semicolons, single-pass equations, chained bounds (a<=x<=b), [i in I | cond], Unicode math, native SOCP/SDP/CVaR/Bilevel/Robust, compiler-in-the-loop verification, automated solver pipeline with residual & gap checks, and unified CPU/GPU open-source + commercial FOSI solvers.",
+                        "firma_v050": "Native AOT Rust (<5 ms startup), zero semicolons, single-pass equations, chained bounds (a<=x<=b), [i in I | cond], Unicode math, native SOCP/SDP/CVaR/Bilevel/Robust, compiler-in-the-loop verification, embedded pure-Rust Harness² recursive agent engine, and unified CPU/GPU open-source + commercial FOSI solvers.",
                         "compared_against": lang,
                         "reference_doc": "docs/02-syntax-comparison.md"
                     })
@@ -170,7 +170,7 @@ pub fn handle_mcp_v4_jsonrpc(req: &Value) -> Value {
                         None => json!({ "error": format!("Unknown mode '{mode_str}'; expected 'parallel' or 'sequential'") }),
                     }
                 }
-                _ => json!({ "error": format!("Unknown FIRMA v0.4.1 MCP tool '{tool}'") }),
+                _ => json!({ "error": format!("Unknown FIRMA v0.4.0 MCP tool '{tool}'") }),
             };
 
             json!({

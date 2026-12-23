@@ -342,7 +342,7 @@ fn dispatch(cmd: Commands) {
             println!("Author  : Muhammad Abdillah — Electrical Engineering, Universitas Pertamina");
             println!("License : MIT");
             println!("Pipeline: Structure Analysis -> Solver Selection -> Execution -> Residual & Gap Check -> Conflict Diagnosis -> Summary");
-            println!("Solvers : 20 FOSI Backends (RAHPR_LP, RAHPR_MILP, Clarabel, FIRMA_Native, HiGHS, Ipopt, Gurobi, CPLEX, Xpress, COPT, MOSEK, KNITRO, CONOPT, SCIP, CBC, GLPK, BARON, SHOT, Bonmin, NVIDIA cuOpt)");
+            println!("Solvers : FOSI Backends (RAHPR_LP, RAHPR_MILP, Rust_MIP_MIQP, Rust_NLP, Rust_MINLP_OA, Rust_MINLP_BB, Rust_MINLP_ECP, Rust_MINLP_ESH, Rust_Global_MINLP, Rust_Global_NLP, Rust_MPEC_NLP, Rust_Stochastic, FIRMA_MISOCP, FIRMA_MINLP, Clarabel, FIRMA_Native, HiGHS, Ipopt, Gurobi, CPLEX, Xpress, COPT, MOSEK, KNITRO, SCIP, CBC, GLPK, Bonmin, Couenne, NVIDIA cuOpt)");
         }
         Commands::PipelineDemo { model, audience } => {
             let cert = LicenseCertificate {

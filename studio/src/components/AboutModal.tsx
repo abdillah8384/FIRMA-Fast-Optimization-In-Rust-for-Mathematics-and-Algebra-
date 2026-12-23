@@ -19,7 +19,7 @@ export const AboutModal: React.FC<Props> = ({ onClose, dark }) => (
             ∑
           </div>
           <div>
-            <h3 className="text-sm font-bold">FIRMA Studio v0.4.1</h3>
+            <h3 className="text-sm font-bold">FIRMA Studio v0.4.2</h3>
             <p className="text-[11px] text-brand-300">
               Fast Optimization in Rust for Mathematics and Algebra
             </p>

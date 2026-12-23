@@ -69,11 +69,11 @@ export const AgentPipelinePanel: React.FC<Props> = ({
           {/* Preview of the 5 stages */}
           <div className="grid grid-cols-5 gap-2 text-[11px]">
             {[
-              { step: "1", title: "Profiler", desc: "Cek tipe model" },
-              { step: "2", title: "Router", desc: "Pilih solver" },
-              { step: "3", title: "Solver", desc: "Hitung solusi" },
-              { step: "4", title: "QA Gate", desc: "Verifikasi hasil" },
-              { step: "5", title: "Report", desc: "Ringkasan & IIS" },
+              { step: "1", title: "Profiler", desc: "Detect model class" },
+              { step: "2", title: "Router", desc: "Select solver" },
+              { step: "3", title: "Solver", desc: "Compute solution" },
+              { step: "4", title: "QA Gate", desc: "Verify result" },
+              { step: "5", title: "Report", desc: "Summary & IIS" },
             ].map((s) => (
               <div
                 key={s.step}
@@ -449,9 +449,9 @@ export const AgentPipelinePanel: React.FC<Props> = ({
               const kindLabel = m.summary
                 ? m.summary
                 : m.kind === "license_verified"
-                  ? `Lisensi terverifikasi (${String(m.payload?.tier ?? "enterprise")} · ${String(m.payload?.customer ?? "FIRMA")})`
+                  ? `License verified (${String(m.payload?.tier ?? "enterprise")} · ${String(m.payload?.customer ?? "FIRMA")})`
                   : m.kind === "solver_routed"
-                    ? `Solver dipilih: ${String(m.payload?.primary_solver ?? report.routing.primary_solver)}`
+                    ? `Solver selected: ${String(m.payload?.primary_solver ?? report.routing.primary_solver)}`
                     : m.kind === "verification_certificate"
                       ? `QA Certificate: verified=${String(m.payload?.verified ?? true)} (${String(m.payload?.solver_used ?? solveResult.solver_used)})`
                       : m.kind === "iis_diagnosis"

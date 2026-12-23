@@ -1,0 +1,4253 @@
+[
+  {
+    "slug": "acadopy",
+    "name": "acadopy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Python bindings for the ACADO toolkit for automatic control and dynamic optimization.",
+    "repo": "force-h2020/acadopy",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "acados",
+    "name": "acados",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Fast embedded solvers for nonlinear optimal control, with Python, MATLAB and Octave interfaces.",
+    "repo": "acados/acados",
+    "pypi": null,
+    "home": "https://docs.acados.org/index.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "alpine",
+    "name": "Alpine.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "Global spatial branch-and-bound for non-convex MINLP and quadratic models in Julia.",
+    "repo": "lanl-ansi/Alpine.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "amplpy",
+    "name": "amplpy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python API for AMPL",
+    "repo": "ampl/amplpy",
+    "pypi": "amplpy",
+    "home": "https://amplpy.ampl.com/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "arm-mango",
+    "name": "arm-mango",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "parallel bayesian optimization over complex search spaces",
+    "repo": "ARM-software/mango",
+    "pypi": "arm-mango",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ax",
+    "name": "ax",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Ax: Meta's platform for adaptive experimentation and Bayesian optimization.",
+    "repo": "facebook/Ax",
+    "pypi": "ax-platform",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "balans",
+    "name": "balans",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Balans: Bandit-based Adaptive Large Neighborhood Search",
+    "repo": "skadio/balans",
+    "pypi": "balans",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "bayesian-optimization",
+    "name": "bayesian-optimization",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Bayesian Optimization package",
+    "repo": "fmfn/BayesianOptimization",
+    "pypi": "bayesian-optimization",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "bayesianevolution",
+    "name": "bayesianevolution",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "STEADE: surrogate-assisted Bayesian differential evolution for the NeurIPS 2020 black-box optimization challenge.",
+    "repo": "subhodipbiswas/BayesianEvolution",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "bayeso",
+    "name": "bayeso",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Simple, but essential Bayesian optimization package",
+    "repo": "jungtaekkim/bayeso",
+    "pypi": "bayeso",
+    "home": "https://bayeso.readthedocs.io/en/main",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "bayesopt",
+    "name": "bayesopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "AGPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "BayesOpt is an efficient implementation of the Bayesian optimization methodology for nonlinear optimization, experimental design and hyperparameter tuning",
+    "repo": "rmcantin/bayesopt",
+    "pypi": "bayesopt",
+    "home": "https://bayesopt.github.io",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "beers",
+    "name": "BEERS",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "LP"
+    ],
+    "desc": "Bilevel exact solver for linear bilevel programs: a HiGHS fork enforcing follower optimality with complementarity branch-and-bound, no big-M.",
+    "repo": "thkleinert/Beers",
+    "pypi": null,
+    "home": "https://beers-solver.com",
+    "install": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j",
+    "flp": false
+  },
+  {
+    "slug": "bioptim",
+    "name": "bioptim",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Optimal control framework for biomechanics, built on CasADi with Ipopt and Acados solvers.",
+    "repo": "pyomeca/bioptim",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "black-box",
+    "name": "black-box",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Python module for parallel optimization of expensive black-box functions",
+    "repo": "paulknysh/blackbox",
+    "pypi": "black-box",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "bolib",
+    "name": "bolib",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python library for Bayesian Optimization.",
+    "repo": null,
+    "pypi": "bolib",
+    "home": "https://gitlab.com/ibaidev/bolib",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "botorch",
+    "name": "botorch",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Bayesian Optimization in PyTorch",
+    "repo": "pytorch/botorch",
+    "pypi": "botorch",
+    "home": "https://botorch.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "casadi",
+    "name": "CasADi",
+    "kind": "interface",
+    "lang": "cpp",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "Symbolic framework for optimization and optimal control, with Python bindings.",
+    "repo": "casadi/casadi",
+    "pypi": "casadi",
+    "home": "https://web.casadi.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cbc",
+    "name": "CBC",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP"
+    ],
+    "desc": "Open-source mixed-integer linear programming solver from COIN-OR.",
+    "repo": "coin-or/Cbc",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cbx",
+    "name": "cbx",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "CBXpy",
+    "repo": "PdIPS/CBXpy",
+    "pypi": "cbx",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "choco",
+    "name": "choco",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "CP"
+    ],
+    "desc": "Python bindings to the Choco Constraint Programming solver",
+    "repo": "chocoteam/pychoco",
+    "pypi": "pychoco",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "clarabel",
+    "name": "Clarabel",
+    "kind": "solver",
+    "lang": "rust",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Interior-point conic solver written in Rust, with wide language support.",
+    "repo": "oxfordcontrol/Clarabel.rs",
+    "pypi": "clarabel",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cma",
+    "name": "cma",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "CMA-ES, Covariance Matrix Adaptation Evolution Strategy for non-linear numerical optimization in Python",
+    "repo": "CMA-ES/pycma",
+    "pypi": "cma",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cmaes",
+    "name": "cmaes",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Lightweight Covariance Matrix Adaptation Evolution Strategy (CMA-ES) implementation for Python 3.",
+    "repo": "CyberAgentAILab/cmaes",
+    "pypi": "cmaes",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cobyqa",
+    "name": "cobyqa",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Constrained Optimization BY Quadratic Approximations",
+    "repo": "cobyqa/cobyqa",
+    "pypi": "cobyqa",
+    "home": "https://github.com/ragonneau/cobyqa",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "convex-jl",
+    "name": "Convex.jl",
+    "kind": "interface",
+    "lang": "julia",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Disciplined convex programming in Julia, solving through many conic backends.",
+    "repo": "jump-dev/Convex.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "coptpy",
+    "name": "coptpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "The Python interface of the Cardinal Optimizer",
+    "repo": null,
+    "pypi": "coptpy",
+    "home": "https://www.shanshu.ai/copt",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cosmo",
+    "name": "COSMO.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Accelerated ADMM solver for convex conic problems: LP, QP, SOCP and SDP.",
+    "repo": "oxfordcontrol/COSMO.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cplex",
+    "name": "CPLEX",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MIQP"
+    ],
+    "desc": "IBM's commercial LP and MIP solver, with a free Community Edition.",
+    "repo": null,
+    "pypi": "cplex",
+    "home": "https://www.ibm.com/products/ilog-cplex-optimization-studio",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cpmpy",
+    "name": "cpmpy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "CP"
+    ],
+    "desc": "A numpy-based library for modeling constraint programming problems",
+    "repo": "CPMpy/cpmpy",
+    "pypi": "cpmpy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cuopt",
+    "name": "cuopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "GPU-accelerated optimization library from NVIDIA for LP and mixed-integer problems.",
+    "repo": "NVIDIA/cuopt",
+    "pypi": null,
+    "home": "https://www.nvidia.com/en-us/ai-data-science/products/cuopt",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cupdlpx",
+    "name": "cupdlpx",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python bindings for cuPDLPx, a GPU-accelerated first-order solver for large-scale linear programming",
+    "repo": "MIT-Lu-Lab/cuPDLPx",
+    "pypi": "cupdlpx",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cvxopt",
+    "name": "cvxopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Convex optimization package",
+    "repo": "cvxopt/cvxopt",
+    "pypi": "cvxopt",
+    "home": "https://cvxopt.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cvxpy",
+    "name": "CVXPY",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "NLP"
+    ],
+    "desc": "Convex optimization modeling language that canonicalizes problems for many solvers.",
+    "repo": "cvxpy/cvxpy",
+    "pypi": "cvxpy",
+    "home": "https://www.cvxpy.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "cyipopt",
+    "name": "cyipopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "A Cython wrapper to the IPOPT optimization package",
+    "repo": "mechmotum/cyipopt",
+    "pypi": "cyipopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "cylp",
+    "name": "cylp",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "A Python interface for CLP, CBC, and CGL",
+    "repo": "coin-or/CyLP",
+    "pypi": "cylp",
+    "home": "http://coin-or.github.io/CyLP",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "deap",
+    "name": "deap",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Distributed Evolutionary Algorithms in Python",
+    "repo": "DEAP/deap",
+    "pypi": "deap",
+    "home": "https://github.com/7ossam81/EvoloPy",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dfoalgos",
+    "name": "dfoalgos",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Derivative-free optimization algorithms",
+    "repo": null,
+    "pypi": "dfoalgos",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dfogn",
+    "name": "dfogn",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A simple derivative-free solver for (box constrained) nonlinear least-squares minimization",
+    "repo": null,
+    "pypi": "DFOGN",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "didppy",
+    "name": "didppy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0 OR MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python bindings for DIDP: modeling and solving domain-independent dynamic programming problems.",
+    "repo": "domain-independent-dp/didp-rs",
+    "pypi": "didppy",
+    "home": "https://didppy.readthedocs.io/en/stable",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "discopt",
+    "name": "discopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "LP",
+      "MINLP",
+      "NLP",
+      "GenAI"
+    ],
+    "desc": "MINLP solver with a Rust core: spatial branch and bound over convex relaxations.",
+    "repo": "jkitchin/discopt",
+    "pypi": "discopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dlib",
+    "name": "dlib",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A toolkit for making real world machine learning and data analysis applications",
+    "repo": "davisking/dlib",
+    "pypi": "dlib",
+    "home": "http://dlib.net",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "docplex",
+    "name": "docplex",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "The IBM Decision Optimization CPLEX Modeling for Python",
+    "repo": "IBMDecisionOptimization/docplex",
+    "pypi": "docplex",
+    "home": "https://ibmdecisionoptimization.github.io/docplex-doc",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "doopl",
+    "name": "doopl",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "A Python interface to OPL.",
+    "repo": "IBMDecisionOptimization/doopl",
+    "pypi": "doopl",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dualip",
+    "name": "dualip",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Extreme-scale linear programming solver based on dual decomposition and PyTorch, from LinkedIn.",
+    "repo": "linkedin/DuaLip",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dwave-optimization",
+    "name": "dwave-optimization",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "QPP"
+    ],
+    "desc": "Enables the formulation of nonlinear models for industrial optimization problems.",
+    "repo": "dwavesystems/dwave-optimization",
+    "pypi": "dwave-optimization",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "dymos",
+    "name": "dymos",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Open-Source Optimization of Dynamic Multidisciplinary Systems",
+    "repo": "OpenMDAO/dymos",
+    "pypi": "dymos",
+    "home": "https://openmdao.github.io/dymos",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "eago",
+    "name": "EAGO.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MINLP",
+      "NLP"
+    ],
+    "desc": "Rigorous global optimization of non-convex models via convex relaxations.",
+    "repo": "PSORLab/EAGO.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "ecos",
+    "name": "ECOS.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Julia interface to ECOS, a first-order conic solver for LP and SOCP.",
+    "repo": "jump-dev/ECOS.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "egobox",
+    "name": "egobox",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Efficient Global Optimization toolbox in Rust with a Python module for expensive black-box functions.",
+    "repo": "relf/egobox",
+    "pypi": "egobox",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "evolopy",
+    "name": "evolopy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "An open source nature-inspired optimization toolbox with parallel processing capabilities",
+    "repo": "7ossam81/EvoloPy",
+    "pypi": "evolopy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "evoopt",
+    "name": "evoopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "EvoOpt: Python Implementation of State-of-Art Evolutionary Algorithms",
+    "repo": "tsyet12/EvoOpt",
+    "pypi": "evoopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "evostra",
+    "name": "evostra",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Evolution Strategy Solver in Python",
+    "repo": "alirezamika/evostra",
+    "pypi": "evostra",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "feloopy",
+    "name": "FelooPy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP",
+      "CP",
+      "GPP",
+      "MOP",
+      "PSP",
+      "DWP",
+      "UP",
+      "Benchmarking"
+    ],
+    "desc": "FelooPy: Efficient and feature-rich integrated decision environment",
+    "repo": "feloopy/feloopy",
+    "pypi": "feloopy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "flowty",
+    "name": "flowty",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Exact multi-commodity flow optimization for large-scale network problems.",
+    "repo": null,
+    "pypi": null,
+    "home": "https://flowty.ai",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "freelunch",
+    "name": "freelunch",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Heuristic and meta-heuristic optimisation suite in Python",
+    "repo": null,
+    "pypi": "freelunch",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gaft",
+    "name": "gaft",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Genetic Algorithm Framework in Python",
+    "repo": "PytLab/gaft",
+    "pypi": "gaft",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gamspy",
+    "name": "gamspy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Algebraic modeling and mathematical optimization in Python",
+    "repo": "GAMS-dev/gamspy",
+    "pypi": "gamspy",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "gecode-python",
+    "name": "gecode-python",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL",
+    "caps": [
+      "CP"
+    ],
+    "desc": "bindings for the Gecode constraint-programming library",
+    "repo": null,
+    "pypi": "gecode-python",
+    "home": "https://launchpad.net/gecode-python",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gekko",
+    "name": "GEKKO",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "Machine learning and dynamic optimization package for process systems, with APOPT and IPOPT.",
+    "repo": "BYU-PRISM/GEKKO",
+    "pypi": "gekko",
+    "home": "https://gekko.readthedocs.io",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "gemseo",
+    "name": "gemseo",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Generic Engine for Multi-disciplinary Scenarios, Exploration and Optimization",
+    "repo": null,
+    "pypi": "gemseo",
+    "home": "https://gemseo.readthedocs.io/en/stable",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "geneticalgorithm",
+    "name": "geneticalgorithm",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "An easy implementation of genetic-algorithm (GA) to solve continuous and combinatorial optimization problems with real, integer, and mixed variables in Python",
+    "repo": "rmsolgi/geneticalgorithm",
+    "pypi": "geneticalgorithm",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "goptpy",
+    "name": "goptpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Global optimization tools for multiextremal nondifferentiable functions (GotPy).",
+    "repo": "redb0/gotpy",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gpkit",
+    "name": "gpkit",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Package for defining and manipulating geometric programming models.",
+    "repo": "convexengineering/gpkit",
+    "pypi": "gpkit",
+    "home": "https://gpkit.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gradient-free-optimizers",
+    "name": "gradient-free-optimizers",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Lightweight optimization with local, global, population-based and sequential techniques across mixed search spaces",
+    "repo": "SimonBlanke/Gradient-Free-Optimizers",
+    "pypi": "gradient-free-optimizers",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gurobi",
+    "name": "Gurobi",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "High-performance commercial solver for LP, MIP and nonconvex QP, free for academics.",
+    "repo": null,
+    "pypi": "gurobipy",
+    "home": "https://www.gurobi.com",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "gurobi-optimods",
+    "name": "gurobi-optimods",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Data-driven APIs for common optimization tasks",
+    "repo": "Gurobi/gurobi-optimods",
+    "pypi": "gurobi-optimods",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "gyopt",
+    "name": "gyopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "The Bayesian Optimization Toolbox",
+    "repo": "sheffieldml/GPyOpt",
+    "pypi": "GPyOpt",
+    "home": "http://sheffieldml.github.io/GPyOpt",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "hebo",
+    "name": "hebo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Heteroscedastic evolutionary bayesian optimisation",
+    "repo": "huawei-noah/HEBO",
+    "pypi": "HEBO",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "heuristic_optimization",
+    "name": "heuristic_optimization",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Heuristics for derivative-free optimization",
+    "repo": "tjanson/heuristic_optimization",
+    "pypi": "heuristic_optimization",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "hexaly",
+    "name": "hexaly",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP",
+      "CP",
+      "GPP",
+      "MOP"
+    ],
+    "desc": "Hexaly Optimizer is the premier all-terrain & all-in-one optimization solver.",
+    "repo": null,
+    "pypi": "hexaly",
+    "home": "https://www.hexaly.com",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "highs",
+    "name": "HiGHS",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP"
+    ],
+    "desc": "Fast open-source solver for linear programming and mixed-integer problems.",
+    "repo": "ERGO-Code/HiGHS",
+    "pypi": null,
+    "home": "https://highs.dev",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "hpbandster",
+    "name": "hpbandster",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "HyPerBAND on STERoids, a distributed Hyperband implementation with lots of room for improvement",
+    "repo": "automl/HpBandSter",
+    "pypi": "hpbandster",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "hypatia",
+    "name": "Hypatia.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Interior-point solver for general convex conic optimization in Julia.",
+    "repo": "jump-dev/Hypatia.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "hyperopt",
+    "name": "hyperopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Distributed Asynchronous Hyperparameter Optimization",
+    "repo": "hyperopt/hyperopt",
+    "pypi": "hyperopt",
+    "home": "http://hyperopt.github.io/hyperopt",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "hyperopt-sklearn",
+    "name": "hyperopt-sklearn",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Hyperparameter Optimization for sklearn",
+    "repo": "hyperopt/hyperopt-sklearn",
+    "pypi": "hyperopt-sklearn",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "idinn",
+    "name": "idinn",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Inventory dynamics-informed neural networks and other related controllers for solving single-sourcing and dual-sourcing problems.",
+    "repo": null,
+    "pypi": "idinn",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "iminuit",
+    "name": "iminuit",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Jupyter-friendly Python frontend for MINUIT2 in C++",
+    "repo": "scikit-hep/iminuit",
+    "pypi": "iminuit",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "indago",
+    "name": "indago",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python module for numerical optimization",
+    "repo": null,
+    "pypi": "indago",
+    "home": "https://gitlab.com/sivic/indago",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "insideopt-seeker",
+    "name": "insideopt-seeker",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP",
+      "UP"
+    ],
+    "desc": "Seeker: InsideOpt's commercial solver for optimization under uncertainty.",
+    "repo": null,
+    "pypi": "insideopt-seeker",
+    "home": "https://insideopt.com",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "inspyred",
+    "name": "inspyred",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A framework for creating bio-inspired computational intelligence algorithms in Python",
+    "repo": "aarongarrett/inspyred",
+    "pypi": "inspyred",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ipopt",
+    "name": "Ipopt",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "NLP"
+    ],
+    "desc": "Interior-point solver for large-scale nonlinear optimization.",
+    "repo": "coin-or/Ipopt",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "jmetalpy",
+    "name": "jmetalpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python version of the jMetal framework",
+    "repo": "jMetal/jMetalPy",
+    "pypi": "jmetalpy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "jump",
+    "name": "JuMP",
+    "kind": "interface",
+    "lang": "julia",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "Algebraic modeling language for mathematical optimization in Julia.",
+    "repo": "jump-dev/JuMP.jl",
+    "pypi": null,
+    "home": "https://jump.dev",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "juniper",
+    "name": "Juniper.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MILP",
+      "MINLP",
+      "NLP"
+    ],
+    "desc": "Nonlinear integer programming: a MIP framework with a Julia NLP solver inside.",
+    "repo": "lanl-ansi/Juniper.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "kalis",
+    "name": "kalis",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "CP"
+    ],
+    "desc": "KALIS: Artelys constraint programming solver with Python interfaces.",
+    "repo": null,
+    "pypi": null,
+    "home": "https://www.artelys.com/docs/kalis/index.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "knitro",
+    "name": "knitro",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python interface to the nonlinear programming solver Artelys Knitro",
+    "repo": null,
+    "pypi": "knitro",
+    "home": "https://www.artelys.com/docs/knitro/index.html",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "lindo",
+    "name": "lindo",
+    "kind": "interface",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python interface to LINDO API",
+    "repo": "lindosystems/lingoapi-python",
+    "pypi": "lindo",
+    "home": "https://www.lindo.com",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "linopy",
+    "name": "linopy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Linear optimization with N-D labeled arrays in Python",
+    "repo": "PyPSA/linopy",
+    "pypi": "linopy",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "lpsolve55",
+    "name": "lpsolve55",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-2.1",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python bindings for the lp_solve linear and mixed-integer programming solver.",
+    "repo": "chandu-atina/lp_solve_python_3x",
+    "pypi": null,
+    "home": "http://web.mit.edu/lpsolve/doc/Python.htm",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "lpsolvers",
+    "name": "lpsolvers",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Linear programming solvers in Python with a unified API.",
+    "repo": "stephane-caron/lpsolvers",
+    "pypi": "lpsolvers",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "madnlp",
+    "name": "MadNLP.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP"
+    ],
+    "desc": "Interior-point NLP solver written in pure Julia, with GPU support.",
+    "repo": "madsuite-org/MadNLP.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "mathopt",
+    "name": "mathopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "MathOpt: Google OR-Tools bindings for mathematical optimization.",
+    "repo": "google/or-tools",
+    "pypi": null,
+    "home": "https://developers.google.com/optimization/math_opt",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "mealpy",
+    "name": "mealpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "MEALPY: An Open-source Library for Latest Meta-heuristic Algorithms in Python",
+    "repo": "thieu1995/mealpy",
+    "pypi": "mealpy",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "midaco",
+    "name": "midaco",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "MIDACO: mixed-integer multi-objective global optimizer using evolutionary dual-ascent, free for research use.",
+    "repo": null,
+    "pypi": null,
+    "home": "http://www.midaco-solver.com/index.php/download/python",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "mindoptpy",
+    "name": "mindoptpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "mindoptpy is a Python wrapper around mindopt with Cython.",
+    "repo": null,
+    "pypi": "mindoptpy",
+    "home": "https://mindopt.tech",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "minizinc",
+    "name": "minizinc",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "CP"
+    ],
+    "desc": "Access MiniZinc directly from Python",
+    "repo": "MiniZinc/minizinc-python",
+    "pypi": "minizinc",
+    "home": "https://minizinc-python.readthedocs.io/en/latest/index.html",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "miosqp",
+    "name": "miosqp",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Mixed-integer quadratic programming solver built on OSQP.",
+    "repo": "osqp/miosqp",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "mip",
+    "name": "mip",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python tools for Modeling and Solving Mixed-Integer Linear Programs (MIPs)",
+    "repo": "coin-or/python-mip",
+    "pypi": "mip",
+    "home": "https://www.python-mip.com",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "mipego",
+    "name": "mipego",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Mixed Integer Parallel - Efficient Global Optimization with GPU support",
+    "repo": "wangronin/MIP-EGO",
+    "pypi": "mipego",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "moocore",
+    "name": "moocore",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-2.1",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "Core Algorithms for Multi-Objective Optimization",
+    "repo": "multi-objective/moocore",
+    "pypi": "moocore",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "moptipy",
+    "name": "moptipy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A package for metaheuristic optimization in Python.",
+    "repo": "thomasweise/moptipy",
+    "pypi": "moptipy",
+    "home": "https://thomasweise.github.io/moptipy",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "mosek",
+    "name": "MOSEK",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "Commercial solver for conic, nonlinear and integer optimization.",
+    "repo": null,
+    "pypi": "mosek",
+    "home": "https://www.mosek.com",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "mystic",
+    "name": "mystic",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "constrained nonlinear optimization for scientific machine learning, UQ, and AI",
+    "repo": "uqfoundation/mystic",
+    "pypi": "mystic",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "naginterfaces",
+    "name": "naginterfaces",
+    "kind": "interface",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python interfaces to NAG's numerical optimization and machine learning libraries.",
+    "repo": null,
+    "pypi": null,
+    "home": "https://www.nag.com",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "nevergrad",
+    "name": "nevergrad",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Python toolbox for performing gradient-free optimization",
+    "repo": "facebookresearch/nevergrad",
+    "pypi": "nevergrad",
+    "home": "https://facebookresearch.github.io/nevergrad",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "nextmv-py",
+    "name": "nextmv-py",
+    "kind": "interface",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "DWP"
+    ],
+    "desc": "Nextmv Python SDKs for modeling and solving decision optimization problems.",
+    "repo": "nextmv-io/nextmv-py",
+    "pypi": "nextmv",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "nextpipe",
+    "name": "nextpipe",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "DWP"
+    ],
+    "desc": "Framework for Decision Pipeline modeling and execution",
+    "repo": "nextmv-io/nextpipe",
+    "pypi": "nextpipe",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "niapy",
+    "name": "niapy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python micro framework for building nature-inspired algorithms.",
+    "repo": "NiaOrg/NiaPy",
+    "pypi": "niapy",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "nlopt",
+    "name": "NLopt",
+    "kind": "solver",
+    "lang": "c",
+    "free": true,
+    "license": "LGPL",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Nonlinear optimization library collecting many free algorithms behind one API.",
+    "repo": "stevengj/nlopt",
+    "pypi": "nlopt",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "nlpy",
+    "name": "nlpy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "NLPy: a Python library for nonlinear optimization.",
+    "repo": null,
+    "pypi": null,
+    "home": "http://nlpy.sourceforge.net",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "oasis",
+    "name": "oasis",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Optimal Asymptotic Sequential Importance Sampling",
+    "repo": "MAfarrag/Oasis",
+    "pypi": "oasis",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "octeract",
+    "name": "octeract",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Octeract-Engine: parallel global solver for nonconvex mixed-integer nonlinear problems.",
+    "repo": null,
+    "pypi": null,
+    "home": "https://octeract.gg",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "omlt",
+    "name": "omlt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "OMLT is a Python package for representing machine learning models (such as neural networks) within the Pyomo optimization environment.",
+    "repo": "cog-imperial/OMLT",
+    "pypi": "omlt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "openmdao",
+    "name": "openmdao",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "OpenMDAO framework infrastructure",
+    "repo": "OpenMDAO/OpenMDAO",
+    "pypi": "openmdao",
+    "home": "https://openmdao.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "openopt",
+    "name": "openopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "A python module for numerical optimization",
+    "repo": null,
+    "pypi": "openopt",
+    "home": "http://openopt.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "opro",
+    "name": "opro",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Farsight LLM optimizer",
+    "repo": "google-deepmind/opro",
+    "pypi": "farsight-opro",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optalg",
+    "name": "optalg",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Optimization Algorithms and Wrappers",
+    "repo": "ttinoco/OPTALG",
+    "pypi": "OPTALG",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optapy",
+    "name": "optapy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "CP"
+    ],
+    "desc": "An AI constraint solver that optimizes planning and scheduling problems",
+    "repo": "optapy/optapy",
+    "pypi": "optapy",
+    "home": "https://www.optapy.org/docs/latest/planner-introduction/planner-introduction.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optifarm",
+    "name": "optifarm",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Mathematically optimal Minecraft farm layouts via an OR-Tools CP-SAT model, with optimality proofs.",
+    "repo": "Serranegra/optifarm",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optimagic",
+    "name": "optimagic",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Tools to solve difficult numerical optimization problems.",
+    "repo": "optimagic-dev/optimagic",
+    "pypi": "optimagic",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optimistix",
+    "name": "optimistix",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Nonlinear optimisation in JAX and Equinox.",
+    "repo": "patrick-kidger/optimistix",
+    "pypi": "optimistix",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optimization-algorithms",
+    "name": "optimization-algorithms",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "It is a Python library that contains useful algorithms for several complex problems such as partitioning, floor planning, scheduling.",
+    "repo": "alqmase/optimization-algorithms",
+    "pypi": "optimization-algorithms",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optimization-jl",
+    "name": "Optimization.jl",
+    "kind": "interface",
+    "lang": "julia",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP"
+    ],
+    "desc": "Unified optimization problem interface across the SciML ecosystem.",
+    "repo": "SciML/Optimization.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optimus",
+    "name": "optimus",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "OptiMUS: modeling optimization problems with large language models.",
+    "repo": "teshnizi/OptiMUS",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optlang",
+    "name": "optlang",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Formulate optimization problems using sympy expressions and solve them using interfaces to third-party optimization software (e.g. GLPK).",
+    "repo": "opencobra/optlang",
+    "pypi": "optlang",
+    "home": "https://optlang.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optlean4",
+    "name": "OptLean4",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [],
+    "desc": "Formalized mathematical optimization in Lean 4, built on Mathlib: definitions, algorithms and convergence proofs.",
+    "repo": "safken-lab/optlean4",
+    "pypi": null,
+    "home": "https://safken-lab.github.io/optlean4/",
+    "install": "git clone https://github.com/safken-lab/optlean4 && cd optlean4 && lake exe cache get && lake build",
+    "flp": false
+  },
+  {
+    "slug": "optmod",
+    "name": "optmod",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Optimization Modeling Library",
+    "repo": "ttinoco/OPTMOD",
+    "pypi": "OPTMOD",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optuna",
+    "name": "optuna",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP",
+      "MOP"
+    ],
+    "desc": "A hyperparameter optimization framework",
+    "repo": "optuna/optuna",
+    "pypi": "optuna",
+    "home": "https://optuna.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optuner",
+    "name": "optuner",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "An extensible framework for program autotuning",
+    "repo": null,
+    "pypi": "opentuner",
+    "home": "https://opentuner.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "optyx",
+    "name": "optyx",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Intuitive symbolic interface for constrained optimization problems",
+    "repo": "optyx-dev/optyx",
+    "pypi": "optyx",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "opytimizer",
+    "name": "opytimizer",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Nature-Inspired Python Optimizer",
+    "repo": "gugarosa/opytimizer",
+    "pypi": "opytimizer",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ortools",
+    "name": "OR-Tools",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "CP",
+      "IP",
+      "LP",
+      "MILP"
+    ],
+    "desc": "Google's suite for combinatorial optimization: routing, scheduling, LP and MIP.",
+    "repo": "google/or-tools",
+    "pypi": "ortools",
+    "home": "https://developers.google.com/optimization",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "orion",
+    "name": "orion",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Asynchronous [black-box] Optimization",
+    "repo": "Epistimio/orion",
+    "pypi": "orion",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "orlm",
+    "name": "orlm",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Training open-source language models for optimization modeling (OR-Instruct).",
+    "repo": "Cardinal-Operations/ORLM",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "osqp",
+    "name": "OSQP",
+    "kind": "solver",
+    "lang": "c",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "Operator splitting solver for convex quadratic programs, with many bindings.",
+    "repo": "osqp/osqp",
+    "pypi": "osqp",
+    "home": "https://osqp.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pagmo",
+    "name": "pagmo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Parallel optimisation for Python",
+    "repo": "esa/pagmo2",
+    "pypi": "pygmo",
+    "home": "https://esa.github.io/pagmo2/index.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pajarito",
+    "name": "Pajarito.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP"
+    ],
+    "desc": "Mixed-integer convex optimization: cutting planes layered on top of any MIP solver.",
+    "repo": "jump-dev/Pajarito.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "parmoo",
+    "name": "parmoo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "Python library for parallel multiobjective simulation optimization",
+    "repo": "parmoo/parmoo",
+    "pypi": "parmoo",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pathwyse",
+    "name": "pathwyse",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "C++ and Python framework for modeling and solving resource-constrained shortest path problems.",
+    "repo": "pathwyse/pathwyse",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pavito",
+    "name": "Pavito.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "LP",
+      "MILP",
+      "MINLP"
+    ],
+    "desc": "Gradient-based outer approximation for convex mixed-integer nonlinear programs.",
+    "repo": "jump-dev/Pavito.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pdfo",
+    "name": "pdfo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Powell's Derivative-Free Optimization solvers",
+    "repo": "pdfo/pdfo",
+    "pypi": "pdfo",
+    "home": "https://www.pdfo.net/index.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "picat",
+    "name": "picat",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "CP"
+    ],
+    "desc": "Picat: a logic-based multi-paradigm language with a built-in constraint programming solver.",
+    "repo": "picat-lang/Picat",
+    "pypi": null,
+    "home": "https://picat-lang.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "picos",
+    "name": "picos",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "A Python interface to conic optimization solvers.",
+    "repo": null,
+    "pypi": "PICOS",
+    "home": "https://picos-api.gitlab.io/picos",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "platypus",
+    "name": "platypus",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Multiobjective optimization in Python",
+    "repo": "Project-Platypus/Platypus",
+    "pypi": "Platypus-Opt",
+    "home": "https://platypus.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "polyopt",
+    "name": "polyopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Polynomial optimization and semidefinite programming solver in Python.",
+    "repo": "PavelTrutman/polyopt",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "poppy",
+    "name": "poppy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Python bindings for poppy Rust library",
+    "repo": "instadeepai/poppy",
+    "pypi": "poppy-py",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "popso",
+    "name": "popso",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MIQP",
+      "NLP",
+      "GenAI"
+    ],
+    "desc": "Open-source LP, MILP, QP and SOCP solver written from scratch in C++20, with a command-line tool and Python bindings.",
+    "repo": "gozwei/popso",
+    "pypi": "popso",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pounce",
+    "name": "POUNCE",
+    "kind": "solver",
+    "lang": "rust",
+    "free": true,
+    "license": "EPL-2.0",
+    "caps": [
+      "LP",
+      "NLP",
+      "QPP",
+      "GenAI"
+    ],
+    "desc": "Pure-Rust interior-point solver: Ipopt's filter line-search NLP core ported to Rust, plus dedicated LP, convex QP, conic and SOS global solvers.",
+    "repo": "jkitchin/pounce",
+    "pypi": "pounce-solver",
+    "home": "https://kitchingroup.cheme.cmu.edu/pounce/",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "primal",
+    "name": "PRIMAL",
+    "kind": "solver",
+    "lang": "c",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MIQP",
+      "NLP",
+      "GenAI"
+    ],
+    "desc": "High-performance open-source solver for linear, mixed-integer, quadratic and conic programming: a modern alternative to proprietary engines.",
+    "repo": "c-vision/Primal",
+    "pypi": "primalsolver",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "prodyn",
+    "name": "prodyn",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Generic dynamic programming implementation for optimal system control.",
+    "repo": "yabata/prodyn",
+    "pypi": null,
+    "home": "https://prodyn.readthedocs.io",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "proxmin",
+    "name": "proxmin",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Proximal methods for constrained optimization",
+    "repo": "pmelchior/proxmin",
+    "pypi": "proxmin",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "psopt",
+    "name": "psopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A particle swarm optimizer for general use",
+    "repo": null,
+    "pypi": "psopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "psopy",
+    "name": "psopy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A SciPy compatible super fast Python implementation for Particle Swarm Optimization.",
+    "repo": "jerrytheo/psopy",
+    "pypi": "psopy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pulp",
+    "name": "PuLP",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP"
+    ],
+    "desc": "Linear and mixed-integer programming modeler with a Pythonic API and a bundled CBC solver.",
+    "repo": "coin-or/pulp",
+    "pypi": "pulp",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "py-bobyqa",
+    "name": "py-bobyqa",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A flexible derivative-free solver for (bound constrained) general objective minimization",
+    "repo": "numericalalgorithmsgroup/pybobyqa",
+    "pypi": "py-bobyqa",
+    "home": "https://numericalalgorithmsgroup.github.io/pybobyqa/build/html/index.html",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyaugmecon",
+    "name": "pyaugmecon",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "An AUGMECON based multi-objective optimization solver for Pyomo.",
+    "repo": "wouterbles/pyaugmecon",
+    "pypi": "pyaugmecon",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pycsp3",
+    "name": "pycsp3",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "CP"
+    ],
+    "desc": "Modeling Constrained Combinatorial Problems in Python",
+    "repo": "xcsp3team/pycsp3",
+    "pypi": "pycsp3",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pydecision",
+    "name": "pydecision",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "A MCDA Library Incorporating a Large Language Model to Enhance Decision Analysis. Now with a built-in Flask web GUI launchable via pyDecision.web_app().",
+    "repo": "Valdecy/pyDecision",
+    "pypi": "pydecision",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pydogs",
+    "name": "pydogs",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Delaunay based approach of hyperparmeter optimization.",
+    "repo": null,
+    "pypi": "pydogs",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pydrake",
+    "name": "pydrake",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Model-based design and verification for robotics",
+    "repo": "RobotLocomotion/drake",
+    "pypi": "drake",
+    "home": "https://drake.mit.edu",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyepo",
+    "name": "pyepo",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "PyTorch/JAX-based End-to-End Predict-then-Optimize Tool",
+    "repo": "khalil-research/PyEPO",
+    "pypi": "pyepo",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pygad",
+    "name": "pygad",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "PyGAD: A Python Library for Building the Genetic Algorithm and Training Machine Learning Algoithms (Keras & PyTorch).",
+    "repo": "ahmedfgad/GeneticAlgorithmPython",
+    "pypi": "pygad",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pygmo",
+    "name": "pygmo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Parallel optimisation for Python",
+    "repo": "esa/pygmo2",
+    "pypi": "pygmo",
+    "home": "https://esa.github.io/pygmo2",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pygpgo",
+    "name": "pygpgo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Bayesian Optimization tools in Python",
+    "repo": "josejimenezluna/pyGPGO",
+    "pypi": "pygpgo",
+    "home": "https://pygpgo.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyipm",
+    "name": "pyipm",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Interval Predictor Models in Python",
+    "repo": "jkaardal/pyipm",
+    "pypi": "pyipm",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyipopt",
+    "name": "pyipopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "it allows you to use ipopt (an optimization tool) via python",
+    "repo": "xuy/pyipopt",
+    "pypi": "pyipopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pymetaheuristic",
+    "name": "pymetaheuristic",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "pymetaheuristic: A Python Library for Metaheuristic Optimization and Collaborative Search",
+    "repo": "Valdecy/pyMetaheuristic",
+    "pypi": "pymetaheuristic",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pymoo",
+    "name": "pymoo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP",
+      "MOP"
+    ],
+    "desc": "Multi-Objective Optimization in Python",
+    "repo": "anyoptimization/pymoo",
+    "pypi": "pymoo",
+    "home": "https://pymoo.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pymoso",
+    "name": "pymoso",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "Python Multi-Objective Simulation Optimization: a package for using, implementing, and testing simulation optimization algorithms.",
+    "repo": "pymoso/PyMOSO",
+    "pypi": "pymoso",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pymprog",
+    "name": "pymprog",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "An easy and flexible mathematical programming environment for Python",
+    "repo": "classner/pymp",
+    "pypi": "pymprog",
+    "home": "http://pymprog.sourceforge.net",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pymultiobjective",
+    "name": "pymultiobjective",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MOP"
+    ],
+    "desc": "A python library for Multiobjective Objectives Optimization Algorithms or Many Objectives Optimization Algorithms",
+    "repo": "Valdecy/pyMultiobjective",
+    "pypi": "pymultiobjective",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pyoframe",
+    "name": "pyoframe",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Blazing fast linear program interface",
+    "repo": "Bravos-Power/pyoframe",
+    "pypi": "pyoframe",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyomo",
+    "name": "Pyomo",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP",
+      "UP"
+    ],
+    "desc": "Algebraic modeling language for optimization, from LP/MIP to dynamic and stochastic problems.",
+    "repo": "pyomo/pyomo",
+    "pypi": "pyomo",
+    "home": "https://www.pyomo.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pyopt",
+    "name": "pyopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "pyOpt: an object-oriented Python framework for nonlinear optimization algorithms.",
+    "repo": "madebr/pyOpt",
+    "pypi": null,
+    "home": "http://www.pyopt.org",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyoptinterface",
+    "name": "pyoptinterface",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Python interface to multiple optimization solvers",
+    "repo": "metab0t/PyOptInterface",
+    "pypi": "pyoptinterface",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "pyopus",
+    "name": "pyopus",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "AGPL-3.0-or-later",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A simulation-based design optimization library",
+    "repo": null,
+    "pypi": "pyopus",
+    "home": "https://fides.fe.uni-lj.si/pyopus",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pypesto",
+    "name": "pypesto",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "python-based Parameter EStimation TOolbox",
+    "repo": "icb-dcm/pypesto",
+    "pypi": "pypesto",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pypricing",
+    "name": "pypricing",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Bayesian price analytics with PyMC",
+    "repo": "arthurmello/pypricing",
+    "pypi": "pypricing",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyriad",
+    "name": "pyriad",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Clustering with nature inspired algorithms",
+    "repo": null,
+    "pypi": "pyriad",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pysmac",
+    "name": "pysmac",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "AGPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "python interface to the hyperparameter optimization tool SMAC.",
+    "repo": "automl/pysmac",
+    "pypi": "pysmac",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pysot",
+    "name": "pysot",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Surrogate Optimization Toolbox",
+    "repo": "dme65/pySOT",
+    "pypi": "pysot",
+    "home": "https://pysot.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyswarms",
+    "name": "pyswarms",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Python-based Particle Swarm Optimization (PSO) library.",
+    "repo": "ljvmiranda921/pyswarms",
+    "pypi": "pyswarms",
+    "home": "https://pyswarms.readthedocs.io/en/latest",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "python-constraint",
+    "name": "python-constraint",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "CP"
+    ],
+    "desc": "python-constraint is a module implementing support for handling CSPs (Constraint Solving Problems) over finite domain",
+    "repo": "python-constraint/python-constraint",
+    "pypi": "python-constraint",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyvroom",
+    "name": "pyvroom",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-2-Clause",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Vehicle routing open-source optimization machine (VROOM)",
+    "repo": "VROOM-Project/pyvroom",
+    "pypi": "pyvroom",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "pyvrp",
+    "name": "pyvrp",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "A state-of-the-art vehicle routing problem solver.",
+    "repo": "PyVRP/PyVRP",
+    "pypi": "pyvrp",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "qhdopt",
+    "name": "QHDOPT",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "QPP"
+    ],
+    "desc": "A software package for nonconvex optimization with quantum devices.",
+    "repo": "jiaqileng/QHDOPT",
+    "pypi": "qhdopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "qiskit-optimization",
+    "name": "qiskit-optimization",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP",
+      "GPP",
+      "QPP"
+    ],
+    "desc": "Qiskit Optimization: A library for optimization applications using quantum computing",
+    "repo": "qiskit-community/qiskit-optimization",
+    "pypi": "qiskit-optimization",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "qpsolvers",
+    "name": "qpsolvers",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "LGPL-3.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "Quadratic programming solvers in Python with a unified API.",
+    "repo": "qpsolvers/qpsolvers",
+    "pypi": "qpsolvers",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "rapids-neurips",
+    "name": "rapids-NeurIPS",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "NVIDIA RAPIDS entry: an ensemble of black-box optimizers, 2nd place in the NeurIPS 2020 BBO challenge.",
+    "repo": "daxiongshu/rapids-ai-BBO-2nd-place-solution",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ray",
+    "name": "ray",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Ray provides a simple, universal API for building distributed applications.",
+    "repo": "ray-project/ray",
+    "pypi": "ray",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "rbfopt",
+    "name": "rbfopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "RBFOpt is a library for black-box optimization using derivative-free optimization tools.",
+    "repo": "coin-or/rbfopt",
+    "pypi": "rbfopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "rebalancer",
+    "name": "rebalancer",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Library for balanced assignment optimization",
+    "repo": "facebook/rebalancer",
+    "pypi": "rebalancer",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "rl4co",
+    "name": "rl4co",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark",
+    "repo": "ai4co/rl4co",
+    "pypi": "rl4co",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "robo",
+    "name": "robo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "RoBO: a toolbox for Bayesian optimization and robust hyperparameter optimization.",
+    "repo": "automl/RoBO",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ropy",
+    "name": "ropy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "UP"
+    ],
+    "desc": "A Python library for robot control",
+    "repo": "robust-opt-cpp/ROCPP",
+    "pypi": "ropy",
+    "home": "https://sites.google.com/usc.edu/robust-opt-cpp/home",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "routeopt",
+    "name": "routeopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Cross-platform CDN route optimizer with a mouse-driven TUI and dynamic OS firewall blocking",
+    "repo": "Zhengzhong-You/RouteOpt",
+    "pypi": "routeopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "rsome",
+    "name": "rsome",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP",
+      "UP"
+    ],
+    "desc": "Robust Stochastic Optimization Made Easy",
+    "repo": "XiongPengNUS/rsome",
+    "pypi": "rsome",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "safeopt",
+    "name": "safeopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Safe Bayesian optimization",
+    "repo": "befelix/safeopt",
+    "pypi": "safeopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "sasoptpy",
+    "name": "sasoptpy",
+    "kind": "interface",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "MIQP",
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "sasoptpy: SAS Optimization Interface for Python",
+    "repo": "sassoftware/sasoptpy",
+    "pypi": "sasoptpy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "sb-arch-opt",
+    "name": "sb-arch-opt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "SBArchOpt: Surrogate-Based Architecture Optimization",
+    "repo": "jbussemaker/SBArchOpt",
+    "pypi": "sb-arch-opt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "science-optimization",
+    "name": "science-optimization",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "MINLP",
+      "MIQP",
+      "MILP",
+      "NLP",
+      "IP",
+      "LP"
+    ],
+    "desc": "A framework for optimization.",
+    "repo": null,
+    "pypi": "science-optimization",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "scikit-opt",
+    "name": "scikit-opt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Swarm Intelligence in Python",
+    "repo": "guofei9987/scikit-opt",
+    "pypi": "scikit-opt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "scikit-optimize",
+    "name": "scikit-optimize",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Sequential model-based optimization toolbox.",
+    "repo": "scikit-optimize/scikit-optimize",
+    "pypi": "scikit-optimize",
+    "home": "https://scikit-optimize.github.io/stable",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "scip",
+    "name": "SCIP",
+    "kind": "solver",
+    "lang": "cpp",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "State-of-the-art solver for constraint integer programming.",
+    "repo": "scipopt/scip",
+    "pypi": "pyscipopt",
+    "home": "https://www.scipopt.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "scipy",
+    "name": "scipy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Fundamental algorithms for scientific computing in Python",
+    "repo": "scipy/scipy",
+    "pypi": "scipy",
+    "home": "https://scipy.org",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "scs",
+    "name": "SCS",
+    "kind": "solver",
+    "lang": "c",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "LP",
+      "NLP"
+    ],
+    "desc": "First-order solver for large-scale convex conic problems.",
+    "repo": null,
+    "pypi": "scs",
+    "home": "https://www.cvxgrp.org/scs/",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "simanneal",
+    "name": "simanneal",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Simulated Annealing in Python",
+    "repo": "perrygeo/simanneal",
+    "pypi": "simanneal",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "simple",
+    "name": "simple",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "AGPL-3.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Simple: global optimization via union-of-polytopes search in Python.",
+    "repo": "chrisstroemel/Simple",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "smt",
+    "name": "smt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "The Surrogate Modeling Toolbox (SMT)",
+    "repo": "SMTorg/smt",
+    "pypi": "smt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "solidpy",
+    "name": "solidpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A comprehensive gradient-free optimization library",
+    "repo": "100/Solid",
+    "pypi": "solidpy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "solverforge",
+    "name": "solverforge",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Dynamic Python bindings for the SolverForge constraint solver.",
+    "repo": "SolverForge/solverforge-py",
+    "pypi": "solverforge",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "spearmint",
+    "name": "spearmint",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Refreshing hypothesis testing in python!",
+    "repo": "HIPS/Spearmint",
+    "pypi": "spearmint",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "spopt",
+    "name": "spopt",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "Spatial Optimization in PySAL",
+    "repo": "pysal/spopt",
+    "pypi": "spopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "spotpy",
+    "name": "spotpy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Statistical Parameter Optimization Tool.",
+    "repo": "thouska/spotpy",
+    "pypi": "spotpy",
+    "home": "https://spotpy.readthedocs.io/en/stable",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ssb-optimize",
+    "name": "ssb-optimize",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Particle Swarm and Nelder-Mead Simplex optimization algorithms with Least Squares Regression and Bootstrap confidence intervals.",
+    "repo": "theleftcoast/swarm-simplex-bootstrap",
+    "pypi": "ssb-optimize",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "swarm-cg",
+    "name": "swarm-cg",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Tools for automatic parametrization of bonded terms in coarse-grained molecular models, with respect to an all-atom trajectory",
+    "repo": "GMPavanLab/Swarm-CG",
+    "pypi": "swarm-cg",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "swarmlib",
+    "name": "swarmlib",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Implementation and visualization of different swarm optimization algorithms.",
+    "repo": null,
+    "pypi": "swarmlib",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "swarmpackagepy",
+    "name": "swarmpackagepy",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Library of swarm optimization algorithms.",
+    "repo": null,
+    "pypi": "SwarmPackagePy",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "swiglpk",
+    "name": "swiglpk",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "MILP",
+      "IP",
+      "LP"
+    ],
+    "desc": "swiglpk - Simple swig bindings for the GNU Linear Programming Kit",
+    "repo": "biosustain/swiglpk",
+    "pypi": "swiglpk",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "tgo",
+    "name": "tgo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Topographical global optimisation",
+    "repo": "stefan-endres/tgo",
+    "pypi": "tgo",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "theseus",
+    "name": "theseus",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "A library for differentiable nonlinear optimization.",
+    "repo": "facebookresearch/theseus",
+    "pypi": "theseus-ai",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "timefold",
+    "name": "timefold",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP",
+      "MOP"
+    ],
+    "desc": "An AI constraint solver that optimizes planning and scheduling problems",
+    "repo": "TimefoldAI/timefold-solver",
+    "pypi": "timefold",
+    "home": "http://solver.timefold.ai",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "trustregion",
+    "name": "trustregion",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "GPL-3.0",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "Trust-region subproblem solvers for nonlinear/nonconvex optimization",
+    "repo": "lindonroberts/trust-region",
+    "pypi": "trustregion",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "tulip",
+    "name": "Tulip.jl",
+    "kind": "solver",
+    "lang": "julia",
+    "free": true,
+    "license": "MPL-2.0",
+    "caps": [
+      "LP"
+    ],
+    "desc": "Interior-point linear programming solver written entirely in pure Julia.",
+    "repo": "ds4dm/Tulip.jl",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "turbo",
+    "name": "turbo",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "TuRBO: trust-region Bayesian optimization for high-dimensional problems.",
+    "repo": "uber-research/TuRBO",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "turbo-neurips",
+    "name": "turbo-NeurIPS",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Open-Source",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Improved TuRBO implementation, entry in the NeurIPS 2020 black-box optimization challenge.",
+    "repo": "nphdang/turbo_bbo_neurips_2020",
+    "pypi": null,
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "ultraopt",
+    "name": "ultraopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "BSD-3-Clause",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Distributed Asynchronous Hyperparameter Optimization Better than HyperOpt",
+    "repo": "auto-flow/ultraopt",
+    "pypi": "ultraopt",
+    "home": "https://auto-flow.github.io/ultraopt/zh",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "unopy",
+    "name": "unopy",
+    "kind": "interface",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "With Uno, finally take full control of your SQP/barrier solver for nonlinearly constrained optimization",
+    "repo": null,
+    "pypi": "unopy",
+    "home": null,
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "worhp",
+    "name": "worhp",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "NLP",
+      "LP"
+    ],
+    "desc": "WORHP: sparse interior-point NLP solver for space trajectory optimization, with Python bindings.",
+    "repo": null,
+    "pypi": null,
+    "home": "https://worhp.de",
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "xpress",
+    "name": "Xpress",
+    "kind": "solver",
+    "lang": "python",
+    "free": false,
+    "license": "Commercial",
+    "caps": [
+      "IP",
+      "LP",
+      "MILP",
+      "MINLP",
+      "MIQP",
+      "NLP"
+    ],
+    "desc": "FICO's commercial optimization suite for LP, MIP and nonlinear problems.",
+    "repo": null,
+    "pypi": "xpress",
+    "home": "https://fico.com/xpress",
+    "install": null,
+    "flp": true
+  },
+  {
+    "slug": "yabox",
+    "name": "yabox",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "Yet another black-box optimization library for Python",
+    "repo": "pablormier/yabox",
+    "pypi": "yabox",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "z3-solver",
+    "name": "z3-solver",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "CP"
+    ],
+    "desc": "an efficient SMT solver library",
+    "repo": "Z3Prover/z3",
+    "pypi": "z3-solver",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "zoofs",
+    "name": "zoofs",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "Apache-2.0",
+    "caps": [
+      "PSP"
+    ],
+    "desc": "zoofs is a Python library for performing feature selection using an variety of nature inspired wrapper algorithms..",
+    "repo": "jaswinder9051998/zoofs",
+    "pypi": "zoofs",
+    "home": null,
+    "install": null,
+    "flp": false
+  },
+  {
+    "slug": "zoopt",
+    "name": "zoopt",
+    "kind": "solver",
+    "lang": "python",
+    "free": true,
+    "license": "MIT",
+    "caps": [
+      "GPP"
+    ],
+    "desc": "A Python Package for Zeroth-Order Optimization",
+    "repo": "polixir/ZOOpt",
+    "pypi": "zoopt",
+    "home": null,
+    "install": null,
+    "flp": false
+  }
+]
